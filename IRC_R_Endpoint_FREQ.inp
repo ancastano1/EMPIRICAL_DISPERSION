@@ -1,0 +1,26 @@
+%oldchk=IRC_R_endpoint_OPT.chk
+%chk=IRC_R_Endpoint_FREQ.chk
+%mem=12GB
+%nprocshared=12
+#p uM06/genECP EmpiricalDispersion=GD3 Freq scf=(xqc,maxcycle=128) scrf=(solvent=dichloromethane,cpcm) Integral=(Grid=UltraFine) geom=check guess=read nosymm
+
+Freq sospecha de minimo entre 3ES y 3MC
+
+0 3
+
+H C N Cl 0
+6-31+G(d,p)
+****
+Pt 0
+LANL2DZ
+****
+
+Pt 0
+LANL2DZ
+
+
+
+
+
+
+

@@ -1,0 +1,21 @@
+%nprocshared=8
+%mem=2GB
+%chk=IRC_TS_F_v11.chk
+%oldchk=TS_3ES_3MC_v11_FREQ.chk
+#p uM06/genECP EmpiricalDispersion=GD3 IRC=(forward,ReadCartesianFC,maxpoints=50,stepsize=5) scrf=(solvent=dichloromethane,cpcm) geom=check guess=mix scf=(xqc,maxcycle=128) nosymm
+
+IRC Forward TS_v11->3MC
+
+0 3
+
+H C N Cl 0
+6-31+G(d,p)
+****
+Pt 0
+LANL2DZ
+****
+
+
+
+
+

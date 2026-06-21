@@ -1,0 +1,8 @@
+%mem=12GB
+%nproc=12
+%chk=singlet.chk
+#n uM06/genECP force guess=read nosymm scrf=(solvent=dichloromethane,cpcm) EmpiricalDispersion=GD3
+
+MECP_Singlet_State
+
+0 1

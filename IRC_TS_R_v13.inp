@@ -1,0 +1,25 @@
+%oldchk=TS_3ES_3MC_v13.chk
+%chk=IRC_TS_v13_R.chk
+%mem=3GB
+%nprocshared=8
+#p uM06/genECP EmpiricalDispersion=GD3 IRC=(reverse,ReadCartesianFC,maxpoints=50,stepsize=5,RecalcFC=5) scrf=(solvent=dichloromethane,cpcm) Integral=(Grid=UltraFine) geom=check guess=read scf=(xqc,maxcycle=128) nosymm
+
+IRC reverse TS_3ES_3MC_v13
+
+0 3
+
+H C N Cl 0
+6-31+G(d,p)
+****
+Pt 0
+LANL2DZ
+****
+
+Pt 0
+LANL2DZ
+
+
+
+
+
+

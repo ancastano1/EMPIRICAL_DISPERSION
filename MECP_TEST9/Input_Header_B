@@ -1,0 +1,8 @@
+%mem=12GB
+%nproc=12
+%chk=triplet.chk
+#n uM06/genECP force guess=read nosymm scrf=(solvent=dichloromethane,cpcm) EmpiricalDispersion=GD3 scf=(xqc,maxcycle=128)
+
+MECP_Triplet_State
+
+0 3

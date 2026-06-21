@@ -1,0 +1,24 @@
+%chk=3ES_STABLE.chk
+%oldchk=3ES.chk
+%nprocshared=20
+%mem=38GB
+#p uM06/genECP scrf=(solvent=dichloromethane,cpcm) EmpiricalDispersion=GD3 Stable=Opt Guess=Read Geom=Check
+
+Stable=opt para follow up con gaussian.
+
+0 3
+
+H C N Cl 0
+6-31+g(d,p)
+****
+Pt 0
+LANL2DZ
+****
+
+Pt 0
+LANL2DZ
+
+
+
+
+

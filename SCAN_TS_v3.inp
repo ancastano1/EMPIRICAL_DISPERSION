@@ -1,0 +1,24 @@
+%oldchk=3ES_STABLE.chk
+%chk=SCAN_TS_v3.chk
+%mem=38GB
+%nprocshared=20
+#p uM06/genECP EmpiricalDispersion=GD3 Opt=(ModRedundant,MaxCycles=100,MaxStep=3) scf=(xqc,maxcycle=128) scrf=(solvent=dichloromethane,cpcm) geom=check guess=read nosymm
+
+SCAN diedro 3ES hacia 3MC con orbitales estables
+
+0 3
+
+D 19 1 11 6 S 23 -2.0
+
+H C N Cl 0
+6-31+G(d,p)
+****
+Pt 0
+LANL2DZ
+****
+
+Pt 0
+LANL2DZ
+
+
+

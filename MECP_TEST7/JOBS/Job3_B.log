@@ -1,0 +1,1996 @@
+ Entering Gaussian System, Link 0=/home/lmod/software/Binaries/g16/B.01/g16
+ Input=Job3_B.gjf
+ Output=Job3_B.log
+ Initial command:
+ /home/lmod/software/Binaries/g16/B.01/l1.exe "/tmp/3966879/Gau-3013871.inp" -scrdir="/tmp/3966879/"
+ Entering Link 1 = /home/lmod/software/Binaries/g16/B.01/l1.exe PID=   3013872.
+  
+ Copyright (c) 1988-2017, Gaussian, Inc.  All Rights Reserved.
+  
+ This is part of the Gaussian(R) 16 program.  It is based on
+ the Gaussian(R) 09 system (copyright 2009, Gaussian, Inc.),
+ the Gaussian(R) 03 system (copyright 2003, Gaussian, Inc.),
+ the Gaussian(R) 98 system (copyright 1998, Gaussian, Inc.),
+ the Gaussian(R) 94 system (copyright 1995, Gaussian, Inc.),
+ the Gaussian 92(TM) system (copyright 1992, Gaussian, Inc.),
+ the Gaussian 90(TM) system (copyright 1990, Gaussian, Inc.),
+ the Gaussian 88(TM) system (copyright 1988, Gaussian, Inc.),
+ the Gaussian 86(TM) system (copyright 1986, Carnegie Mellon
+ University), and the Gaussian 82(TM) system (copyright 1983,
+ Carnegie Mellon University). Gaussian is a federally registered
+ trademark of Gaussian, Inc.
+  
+ This software contains proprietary and confidential information,
+ including trade secrets, belonging to Gaussian, Inc.
+  
+ This software is provided under written license and may be
+ used, copied, transmitted, or stored only in accord with that
+ written license.
+  
+ The following legend is applicable only to US Government
+ contracts under FAR:
+  
+                    RESTRICTED RIGHTS LEGEND
+  
+ Use, reproduction and disclosure by the US Government is
+ subject to restrictions as set forth in subparagraphs (a)
+ and (c) of the Commercial Computer Software - Restricted
+ Rights clause in FAR 52.227-19.
+  
+ Gaussian, Inc.
+ 340 Quinnipiac St., Bldg. 40, Wallingford CT 06492
+  
+  
+ ---------------------------------------------------------------
+ Warning -- This program may not be used in any manner that
+ competes with the business of Gaussian, Inc. or will provide
+ assistance to any competitor of Gaussian, Inc.  The licensee
+ of this program is prohibited from giving any competitor of
+ Gaussian, Inc. access to this program.  By using this program,
+ the user acknowledges that Gaussian, Inc. is engaged in the
+ business of creating and licensing software in the field of
+ computational chemistry and represents and warrants to the
+ licensee that it is not a competitor of Gaussian, Inc. and that
+ it will not use this program in any manner prohibited above.
+ ---------------------------------------------------------------
+  
+
+ Cite this work as:
+ Gaussian 16, Revision B.01,
+ M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria, 
+ M. A. Robb, J. R. Cheeseman, G. Scalmani, V. Barone, 
+ G. A. Petersson, H. Nakatsuji, X. Li, M. Caricato, A. V. Marenich, 
+ J. Bloino, B. G. Janesko, R. Gomperts, B. Mennucci, H. P. Hratchian, 
+ J. V. Ortiz, A. F. Izmaylov, J. L. Sonnenberg, D. Williams-Young, 
+ F. Ding, F. Lipparini, F. Egidi, J. Goings, B. Peng, A. Petrone, 
+ T. Henderson, D. Ranasinghe, V. G. Zakrzewski, J. Gao, N. Rega, 
+ G. Zheng, W. Liang, M. Hada, M. Ehara, K. Toyota, R. Fukuda, 
+ J. Hasegawa, M. Ishida, T. Nakajima, Y. Honda, O. Kitao, H. Nakai, 
+ T. Vreven, K. Throssell, J. A. Montgomery, Jr., J. E. Peralta, 
+ F. Ogliaro, M. J. Bearpark, J. J. Heyd, E. N. Brothers, K. N. Kudin, 
+ V. N. Staroverov, T. A. Keith, R. Kobayashi, J. Normand, 
+ K. Raghavachari, A. P. Rendell, J. C. Burant, S. S. Iyengar, 
+ J. Tomasi, M. Cossi, J. M. Millam, M. Klene, C. Adamo, R. Cammi, 
+ J. W. Ochterski, R. L. Martin, K. Morokuma, O. Farkas, 
+ J. B. Foresman, and D. J. Fox, Gaussian, Inc., Wallingford CT, 2016.
+ 
+ ******************************************
+ Gaussian 16:  ES64L-G16RevB.01 20-Dec-2017
+                13-Apr-2026 
+ ******************************************
+ %mem=12GB
+ %nproc=12
+ Will use up to   12 processors via shared memory.
+ %chk=triplet.chk
+ ----------------------------------------------------------------------
+ #n uM06/genECP force guess=read nosymm scrf=(solvent=dichloromethane,c
+ pcm) EmpiricalDispersion=GD3
+ ----------------------------------------------------------------------
+ 1/10=7,30=1,38=1/1,3;
+ 2/12=2,15=1,17=6,18=5,40=1/2;
+ 3/5=7,11=2,16=1,17=8,25=1,30=1,70=2101,71=1,72=9,74=-54,116=2,124=31/1,2,3;
+ 4/5=1/1;
+ 5/5=2,38=6,53=9/2;
+ 6/7=2,8=2,9=2,10=2,28=1/1;
+ 7/29=1,30=1/1,2,3,16;
+ 1/10=7,30=1/3;
+ 99//99;
+ ------------------
+ MECP_Triplet_State
+ ------------------
+ Symbolic Z-matrix:
+ Charge =  0 Multiplicity = 3
+ 78                   -0.05255   0.14428  -0.8386 
+ 6                    -0.08417   0.39027   3.99167 
+ 6                     1.24245   0.61017   4.36123 
+ 6                     2.24272   0.72555   3.39386 
+ 6                    -0.40456   0.23326   2.63227 
+ 6                     0.59677   0.26798   1.68081 
+ 6                     1.90797   0.57413   2.04192 
+ 6                    -1.76555   0.09804   2.12094 
+ 6                    -2.93817  -0.0224    2.82431 
+ 7                    -3.94147  -0.09018   1.88375 
+ 7                    -2.00924   0.11489   0.76951 
+ 6                    -3.33818  -0.00628   0.62809 
+ 6                    -5.29089  -0.26199   2.04984 
+ 6                    -6.08772  -0.35961   0.95016 
+ 6                    -5.52101  -0.26356  -0.34507 
+ 6                    -4.17159  -0.07133  -0.51147 
+ 6                     2.82165   0.76222   0.91388 
+ 6                     4.18363   0.92766   0.78517 
+ 7                     2.23577   0.7676   -0.32131 
+ 6                     3.20486   0.88714  -1.21829 
+ 7                     4.43282   1.00559  -0.5771 
+ 6                     5.59714   1.12564  -1.29306 
+ 6                     5.54566   1.10805  -2.65652 
+ 6                     4.30715   0.96373  -3.33776 
+ 6                     3.13923   0.86284  -2.62656 
+ 17                   -1.54509  -0.80686  -2.39618 
+ 1                    -0.85427   0.35505   4.76283 
+ 1                     1.49266   0.7241    5.41338 
+ 1                     3.26629   0.94515   3.70191 
+ 1                    -3.13889  -0.07003   3.88519 
+ 1                    -5.64393  -0.31408   3.07352 
+ 1                    -7.15348  -0.51981   1.08042 
+ 1                    -6.15968  -0.35444  -1.21692 
+ 1                    -3.71767   0.00159  -1.49195 
+ 1                     4.98255   0.97613   1.51232 
+ 1                     6.51132   1.22248  -0.71869 
+ 1                     6.47158   1.19014  -3.21729 
+ 1                     4.29066   0.9228   -4.42191 
+ 1                     2.16522   0.74243  -3.09805 
+ 
+
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+ Berny optimization.
+ Initialization pass.
+ Trust Radius=3.00D-01 FncErr=1.00D-07 GrdErr=1.00D-07 EigMax=2.50D+02 EigMin=1.00D-04
+ Number of steps in this run=      2 maximum allowed number of steps=      2.
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0       -0.052554    0.144275   -0.838601
+      2          6           0       -0.084168    0.390274    3.991672
+      3          6           0        1.242452    0.610172    4.361226
+      4          6           0        2.242722    0.725546    3.393857
+      5          6           0       -0.404560    0.233258    2.632273
+      6          6           0        0.596771    0.267976    1.680806
+      7          6           0        1.907968    0.574129    2.041924
+      8          6           0       -1.765546    0.098041    2.120945
+      9          6           0       -2.938175   -0.022401    2.824306
+     10          7           0       -3.941475   -0.090178    1.883750
+     11          7           0       -2.009238    0.114889    0.769511
+     12          6           0       -3.338182   -0.006279    0.628091
+     13          6           0       -5.290890   -0.261987    2.049838
+     14          6           0       -6.087715   -0.359613    0.950156
+     15          6           0       -5.521006   -0.263557   -0.345072
+     16          6           0       -4.171589   -0.071332   -0.511473
+     17          6           0        2.821647    0.762219    0.913877
+     18          6           0        4.183629    0.927659    0.785174
+     19          7           0        2.235767    0.767599   -0.321307
+     20          6           0        3.204859    0.887143   -1.218285
+     21          7           0        4.432824    1.005594   -0.577104
+     22          6           0        5.597137    1.125639   -1.293056
+     23          6           0        5.545661    1.108045   -2.656523
+     24          6           0        4.307155    0.963729   -3.337758
+     25          6           0        3.139226    0.862840   -2.626564
+     26         17           0       -1.545087   -0.806860   -2.396178
+     27          1           0       -0.854272    0.355047    4.762833
+     28          1           0        1.492659    0.724098    5.413380
+     29          1           0        3.266287    0.945152    3.701908
+     30          1           0       -3.138886   -0.070030    3.885189
+     31          1           0       -5.643931   -0.314079    3.073519
+     32          1           0       -7.153475   -0.519805    1.080423
+     33          1           0       -6.159680   -0.354435   -1.216925
+     34          1           0       -3.717674    0.001594   -1.491955
+     35          1           0        4.982546    0.976126    1.512316
+     36          1           0        6.511322    1.222477   -0.718691
+     37          1           0        6.471576    1.190139   -3.217287
+     38          1           0        4.290661    0.922803   -4.421912
+     39          1           0        2.165220    0.742427   -3.098054
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  Pt   0.000000
+     2  C    4.836637   0.000000
+     3  C    5.378875   1.394578   0.000000
+     4  C    4.849728   2.425739   1.396300   0.000000
+     5  C    3.489813   1.405443   2.417435   2.798296   0.000000
+     6  C    2.604676   2.412206   2.778246   2.419311   1.381723
+     7  C    3.510818   2.793551   2.413166   1.400967   2.410911
+     8  C    3.419853   2.532203   3.785391   4.252091   1.460144
+     9  C    4.665992   3.111012   4.498879   5.265501   2.553711
+    10  N    4.752881   4.421875   5.788046   6.417953   3.629691
+    11  N    2.532884   3.763516   4.870237   5.033811   2.461480
+    12  C    3.601278   4.696758   5.941256   6.271485   3.560935
+    13  C    5.995690   5.595187   6.984822   7.716017   4.945778
+    14  C    6.314803   6.771685   8.142925   8.749024   5.956447
+    15  C    5.505804   6.985274   8.285952   8.673718   5.940490
+    16  C    4.137627   6.099050   7.315701   7.551821   4.915936
+    17  C    3.422581   4.249109   3.794890   2.546919   3.693386
+    18  C    4.603866   5.365119   4.641062   3.257789   4.994542
+    19  N    2.427455   4.911850   4.789319   3.715408   3.997560
+    20  C    3.362550   6.181281   5.921038   4.714199   5.318108
+    21  N    4.574807   6.454111   5.892531   4.543512   5.856354
+    22  C    5.752270   7.793994   7.155410   5.777484   7.226681
+    23  C    5.964369   8.741206   8.247077   6.903826   8.008855
+    24  C    5.091596   8.563476   8.294080   7.045087   7.640362
+    25  C    3.728351   7.376628   7.245053   6.088352   6.372610
+    26  Cl   2.357617   6.661234   7.445862   7.086626   5.260035
+    27  H    5.662442   1.090408   2.150030   3.406279   2.180908
+    28  H    6.466154   2.149204   1.087480   2.154315   3.402194
+    29  H    5.680874   3.408431   2.154720   1.091241   3.889220
+    30  H    5.646732   3.091039   4.459307   5.462239   3.022966
+    31  H    6.839465   5.678915   7.066449   7.961327   5.286329
+    32  H    7.385577   7.699267   9.084719   9.756608   6.965859
+    33  H    6.139123   8.037158   9.318680   9.645000   6.948605
+    34  H    3.725632   6.589658   7.696294   7.740903   5.295247
+    35  H    5.618809   5.671157   4.715772   3.333110   5.552214
+    36  H    6.652921   8.147427   7.344485   5.948187   7.748351
+    37  H    7.022552   9.776843   9.225722   7.861696   9.078228
+    38  H    5.684166   9.497954   9.302302   8.082030   8.501889
+    39  H    3.222023   7.446340   7.517303   6.492395   6.300768
+                    6          7          8          9         10
+     6  C    0.000000
+     7  C    1.394049   0.000000
+     8  C    2.408970   3.705078   0.000000
+     9  C    3.726628   4.945004   1.372692   0.000000
+    10  N    4.556878   5.889168   2.196897   1.376899   0.000000
+    11  N    2.764991   4.144205   1.373333   2.259194   2.239893
+    12  C    4.082558   5.464237   2.170871   2.232404   1.395594
+    13  C    5.922972   7.247255   3.544394   2.488468   1.370411
+    14  C    6.753523   8.123717   4.501260   3.680456   2.355959
+    15  C    6.466367   7.847874   4.507269   4.095623   2.737266
+    16  C    5.259133   6.625517   3.570344   3.556843   2.406326
+    17  C    2.404689   1.463789   4.789622   6.118898   6.885278
+    18  C    3.755381   2.623554   6.153473   7.468652   8.261971
+    19  N    2.635221   2.393689   4.735336   6.106444   6.614860
+    20  C    3.948445   3.522622   6.039707   7.409904   7.851615
+    21  N    4.511933   3.663382   6.820770   8.182786   8.796897
+    22  C    5.880740   5.003621   8.180492   9.545796  10.126965
+    23  C    6.633977   5.966011   8.791931  10.163310  10.585630
+    24  C    6.279889   5.903293   8.211245   9.562337   9.819102
+    25  C    5.037001   4.836748   6.868809   8.211604   8.449113
+    26  Cl   4.729125   5.790291   4.612141   5.459810   4.957227
+    27  H    3.407638   3.883466   2.806429   2.871063   4.244781
+    28  H    3.865589   3.400249   4.674182   5.185832   6.530784
+    29  H    3.416100   2.176749   5.341945   6.340480   7.505294
+    30  H    4.350711   5.411405   2.242069   1.080753   2.156458
+    31  H    6.420654   7.673609   4.014862   2.732819   2.089028
+    32  H    7.813282   9.177741   5.522156   4.588823   3.338692
+    33  H    7.377931   8.750387   5.536653   5.178792   3.821577
+    34  H    5.362071   6.668128   4.107694   4.386149   3.384360
+    35  H    4.445772   3.145651   6.832145   8.090500   8.995172
+    36  H    6.453725   5.406683   8.822382  10.168360  10.851577
+    37  H    7.704222   6.990371   9.876212  11.247867  11.665822
+    38  H    7.163574   6.897825   8.953595  10.278967  10.419001
+    39  H    5.051994   5.149163   6.565371   7.855187   7.924855
+                   11         12         13         14         15
+    11  N    0.000000
+    12  C    1.341929   0.000000
+    13  C    3.542671   2.428955   0.000000
+    14  C    4.109959   2.790789   1.361529   0.000000
+    15  C    3.703786   2.403738   2.405940   1.417039   0.000000
+    16  C    2.520191   1.413296   2.801696   2.427139   1.373159
+    17  C    4.876200   6.214158   8.255463   8.979786   8.499237
+    18  C    6.245994   7.581197   9.632297  10.353009   9.842581
+    19  N    4.431251   5.706939   7.958200   8.495150   7.825048
+    20  C    5.633339   6.857017   9.174905   9.623329   8.844622
+    21  N    6.641301   7.928739  10.151758  10.718118  10.037097
+    22  C    7.945611   9.209341  11.473865  11.990569  11.244627
+    23  C    8.354673   9.536932  11.893598  12.267746  11.388381
+    24  C    7.582019   8.667182  11.074793  11.322136  10.346746
+    25  C    6.212845   7.301025   9.705712   9.971147   9.026273
+    26  Cl   3.329661   3.605873   5.839091   5.659810   4.506678
+    27  H    4.163922   4.836989   5.236856   6.514305   6.946349
+    28  H    5.848072   6.838821   7.635596   8.863231   9.128348
+    29  H    6.092574   7.346604   8.798398   9.837271   9.749643
+    30  H    3.319300   3.263813   2.834869   4.170596   4.858709
+    31  H    4.324750   3.375106   1.084101   2.169721   3.421173
+    32  H    5.192560   3.876181   2.115528   1.085576   2.182350
+    33  H    4.625188   3.389122   3.381580   2.168282   1.084570
+    34  H    2.836515   2.153757   3.884428   3.422203   2.153521
+    35  H    7.083681   8.425052  10.361725  11.164717  10.738311
+    36  H    8.720174  10.016805  12.213132  12.807177  12.129501
+    37  H    9.432652  10.604230  12.969460  13.323104  12.417120
+    38  H    8.203190   9.195922  11.622969  11.756462  10.690973
+    39  H    5.725204   6.688210   9.116097   9.258155   8.226117
+                   16         17         18         19         20
+    16  C    0.000000
+    17  C    7.185526   0.000000
+    18  C    8.514044   1.378016   0.000000
+    19  N    6.464842   1.367101   2.245904   0.000000
+    20  C    7.471964   2.169925   2.230131   1.325895   0.000000
+    21  N    8.671793   2.208652   1.387074   2.224664   1.390339
+    22  C    9.872772   3.564544   2.521159   3.517285   2.405300
+    23  C   10.020834   4.504176   3.705800   4.065038   2.756208
+    24  C    8.997130   4.508186   4.124940   3.664436   2.390207
+    25  C    7.667745   3.556079   3.568604   2.477805   1.410016
+    26  Cl   3.315362   5.699723   6.778477   4.591173   5.178712
+    27  H    6.245374   5.337849   6.444385   5.963810   7.247996
+    28  H    8.235309   4.691822   5.357523   5.782797   6.851073
+    29  H    8.608590   2.829185   3.057639   4.156893   4.920919
+    30  H    4.516317   6.711877   8.014032   6.876274   8.197849
+    31  H    3.883154   8.802754  10.166581   8.647804   9.907754
+    32  H    3.409825  10.058548  11.432946   9.580195  10.703207
+    33  H    2.128454   9.297928  10.613021   8.517313   9.446486
+    34  H    1.082913   7.009229   8.274871   6.115606   6.984307
+    35  H    9.433509   2.252414   1.081366   3.309147   3.259490
+    36  H   10.762967   4.060888   2.786877   4.318008   3.360765
+    37  H   11.053945   5.529160   4.617715   5.148525   3.841778
+    38  H    9.374941   5.536645   5.208189   4.589296   3.382819
+    39  H    6.892587   4.065326   4.380382   2.777757   2.152980
+                   21         22         23         24         25
+    21  N    0.000000
+    22  C    1.372088   0.000000
+    23  C    2.360697   1.364552   0.000000
+    24  C    2.763830   2.423030   1.420846   0.000000
+    25  C    2.427768   2.808670   2.419080   1.371143   0.000000
+    26  Cl   6.506108   7.480828   7.349377   6.186299   4.978330
+    27  H    7.542647   8.881908   9.827156   9.624469   8.414812
+    28  H    6.679050   7.873009   9.038672   9.195719   8.207992
+    29  H    4.435584   5.514989   6.756607   7.116225   6.330282
+    30  H    8.854367  10.225554  10.936326  10.425122   9.093287
+    31  H   10.798591  12.145014  12.651592  11.906359  10.536600
+    32  H   11.803243  13.073599  13.337268  12.372035  11.026929
+    33  H   10.698607  11.849859  11.883867  10.760582   9.483591
+    34  H    8.262903   9.384494   9.401586   8.290390   7.003296
+    35  H    2.160726   2.875794   4.208767   4.896889   4.532217
+    36  H    2.094574   1.083978   2.168131   3.432902   3.891060
+    37  H    3.340829   2.114585   1.085594   2.179562   3.400093
+    38  H    3.848327   3.396728   2.173922   1.085052   2.133700
+    39  H    3.400952   3.896527   3.428703   2.166637   1.088802
+                   26         27         28         29         30
+    26  Cl   0.000000
+    27  H    7.285513   0.000000
+    28  H    8.518271   2.463229   0.000000
+    29  H    7.962758   4.295671   2.474623   0.000000
+    30  H    6.522169   2.484031   4.941378   6.487714   0.000000
+    31  H    6.852806   5.122728   7.581799   9.020672   2.644544
+    32  H    6.604784   7.348841   9.750767  10.843880   4.917920
+    33  H    4.784328   8.025473  10.182459  10.711335   5.936131
+    34  H    2.488242   6.888132   8.680624   8.754554   5.408678
+    35  H    7.814433   6.709698   5.240337   2.782233   8.525411
+    36  H    8.475724   9.222338   7.939626   5.490797  10.769996
+    37  H    8.302356  10.864978   9.974730   7.629493  12.016413
+    38  H    6.414927  10.542876  10.227477   8.188181  11.188916
+    39  H    4.081581   8.429765   8.537985   6.891511   8.806777
+                   31         32         33         34         35
+    31  H    0.000000
+    32  H    2.508681   0.000000
+    33  H    4.321520   2.508542   0.000000
+    34  H    4.965246   4.323623   2.483102   0.000000
+    35  H   10.817763  12.235496  11.548522   9.255765   0.000000
+    36  H   12.825445  13.892409  12.778465  10.330578   2.715738
+    37  H   13.733988  14.388754  12.881607  10.402414   4.963079
+    38  H   12.506298  12.779870  11.005132   8.577104   5.974665
+    39  H   10.009364  10.290335   8.604982   6.143031   5.408091
+                   36         37         38         39
+    36  H    0.000000
+    37  H    2.499122   0.000000
+    38  H    4.328393   2.505789   0.000000
+    39  H    4.977993   4.331208   2.510505   0.000000
+ Symmetry turned off by external request.
+ Stoichiometry    C20H13ClN4Pt(3)
+ Framework group  C1[X(C20H13ClN4Pt)]
+ Deg. of freedom   111
+ Full point group                 C1      NOp   1
+ Rotational constants (GHZ):           0.2991434           0.1106060           0.0814215
+ General basis read from cards:  (5D, 7F)
+ ======================================================================================================
+                                       Pseudopotential Parameters
+ ======================================================================================================
+  Center     Atomic      Valence      Angular      Power
+  Number     Number     Electrons     Momentum     of R      Exponent        Coefficient   SO-Coeffient
+ ======================================================================================================
+    1         78           18
+                                      G and up 
+                                                     1      728.9394056       -0.16192680    0.00000000
+                                                     2      320.6567800    -1320.28738520    0.00000000
+                                                     2       52.8680174     -298.31781350    0.00000000
+                                                     2       12.0280128      -87.58370650    0.00000000
+                                                     2        3.5238913       -8.14932740    0.00000000
+                                      S - G
+                                                     0      409.4437358        2.73342180    0.00000000
+                                                     1      274.5419231       59.70243290    0.00000000
+                                                     2      127.5658570      891.45895500    0.00000000
+                                                     2       32.9036631      368.44676560    0.00000000
+                                                     2        5.0593880      238.02630900    0.00000000
+                                                     2        4.1506556     -107.05564540    0.00000000
+                                      P - G
+                                                     0      466.1728892        1.88785680    0.00000000
+                                                     1      120.7888259       76.01386290    0.00000000
+                                                     2       36.4118791      343.55111160    0.00000000
+                                                     2        5.6985408      119.49117860    0.00000000
+                                      D - G
+                                                     0      249.5650763        2.93436780    0.00000000
+                                                     1      126.6678585       59.33065710    0.00000000
+                                                     2       63.1430586      452.44451940    0.00000000
+                                                     2       17.9059470      210.47694790    0.00000000
+                                                     2        4.2239373       58.62541120    0.00000000
+                                      F - G
+                                                     0      121.8158799        3.95342530    0.00000000
+                                                     1       60.8757030       53.85551820    0.00000000
+                                                     2       31.4767147      247.43051330    0.00000000
+                                                     2        9.8811751      127.81879760    0.00000000
+                                                     2        2.7319874       15.37720460    0.00000000
+    2          6
+                                   No pseudopotential on this center.
+    3          6
+                                   No pseudopotential on this center.
+    4          6
+                                   No pseudopotential on this center.
+    5          6
+                                   No pseudopotential on this center.
+    6          6
+                                   No pseudopotential on this center.
+    7          6
+                                   No pseudopotential on this center.
+    8          6
+                                   No pseudopotential on this center.
+    9          6
+                                   No pseudopotential on this center.
+   10          7
+                                   No pseudopotential on this center.
+   11          7
+                                   No pseudopotential on this center.
+   12          6
+                                   No pseudopotential on this center.
+   13          6
+                                   No pseudopotential on this center.
+   14          6
+                                   No pseudopotential on this center.
+   15          6
+                                   No pseudopotential on this center.
+   16          6
+                                   No pseudopotential on this center.
+   17          6
+                                   No pseudopotential on this center.
+   18          6
+                                   No pseudopotential on this center.
+   19          7
+                                   No pseudopotential on this center.
+   20          6
+                                   No pseudopotential on this center.
+   21          7
+                                   No pseudopotential on this center.
+   22          6
+                                   No pseudopotential on this center.
+   23          6
+                                   No pseudopotential on this center.
+   24          6
+                                   No pseudopotential on this center.
+   25          6
+                                   No pseudopotential on this center.
+   26         17
+                                   No pseudopotential on this center.
+   27          1
+                                   No pseudopotential on this center.
+   28          1
+                                   No pseudopotential on this center.
+   29          1
+                                   No pseudopotential on this center.
+   30          1
+                                   No pseudopotential on this center.
+   31          1
+                                   No pseudopotential on this center.
+   32          1
+                                   No pseudopotential on this center.
+   33          1
+                                   No pseudopotential on this center.
+   34          1
+                                   No pseudopotential on this center.
+   35          1
+                                   No pseudopotential on this center.
+   36          1
+                                   No pseudopotential on this center.
+   37          1
+                                   No pseudopotential on this center.
+   38          1
+                                   No pseudopotential on this center.
+   39          1
+                                   No pseudopotential on this center.
+ ======================================================================================================
+   541 basis functions,   958 primitive gaussians,   568 cartesian basis functions
+    99 alpha electrons       97 beta electrons
+       nuclear repulsion energy      2451.6093118577 Hartrees.
+ NAtoms=   39 NActive=   39 NUniq=   39 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    131072 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned off.
+ Nuclear repulsion after empirical dispersion term =     2451.6016858173 Hartrees.
+ ------------------------------------------------------------------------------
+ Polarizable Continuum Model (PCM)
+ =================================
+ Model                : C-PCM.
+ Atomic radii         : UFF (Universal Force Field).
+ Polarization charges : Total charges.
+ Charge compensation  : None.
+ Solution method      : On-the-fly selection.
+ Cavity type          : Scaled VdW (van der Waals Surface) (Alpha=1.100).
+ Cavity algorithm     : GePol (No added spheres)
+                        Default sphere list used, NSphG=   39.
+                        Lebedev-Laikov grids with approx.  5.0 points / Ang**2.
+                        Smoothing algorithm: York/Karplus (Gamma=1.0000).
+                        Polarization charges: spherical gaussians, with
+                                              point-specific exponents (IZeta= 3).
+                        Self-potential: point-specific (ISelfS= 7).
+                        Self-field    : sphere-specific E.n sum rule (ISelfD= 2).
+ 1st derivatives      : Analytical E(r).r(x)/FMM algorithm (CHGder, D1EAlg=3).
+                        Cavity 1st derivative terms included.
+ Solvent              : Dichloromethane, Eps=   8.930000 Eps(inf)=   2.028346
+ ------------------------------------------------------------------------------
+ One-electron integrals computed using PRISM.
+   1 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=   15051 NPrTT=   75593 LenC2=   12347 LenP2D=   38375.
+ LDataN:  DoStor=T MaxTD1= 6 Len=  172
+ NBasis=   541 RedAO= T EigKep=  1.20D-06  NBF=   541
+ NBsUse=   536 1.00D-06 EigRej=  8.94D-07 NBFU=   536
+ Defaulting to unpruned grid for atomic number  78.
+ Initial guess from the checkpoint file:  "triplet.chk"
+ B after Tr=     0.000277    0.000030   -0.000052
+         Rot=    1.000000   -0.000008   -0.000000   -0.000001 Ang=  -0.00 deg.
+ Initial guess <Sx>= 0.0000 <Sy>= 0.0000 <Sz>= 1.0000 <S**2>= 2.0167 S= 1.0056
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Inv3:  Mode=1 IEnd=    30394467.
+ Iteration    1 A*A^-1 deviation from unit magnitude is 7.99D-15 for   3179.
+ Iteration    1 A*A^-1 deviation from orthogonality  is 2.30D-15 for   3168   3142.
+ Iteration    1 A^-1*A deviation from unit magnitude is 7.99D-15 for   3179.
+ Iteration    1 A^-1*A deviation from orthogonality  is 2.61D-15 for   3170   3143.
+ Restarting incremental Fock formation.
+ Error on total polarization charges =  0.02697
+ SCF Done:  E(UM06) =  -1567.56728646     A.U. after   21 cycles
+            NFock= 21  Conv=0.54D-08     -V/T= 2.0602
+ <Sx>= 0.0000 <Sy>= 0.0000 <Sz>= 1.0000 <S**2>= 2.0168 S= 1.0056
+ <L.S>=  0.00000000000    
+ Annihilation of the first spin contaminant:
+ S**2 before annihilation     2.0168,   after     2.0001
+
+ **********************************************************************
+
+            Population analysis using the SCF Density.
+
+ **********************************************************************
+
+ Alpha  occ. eigenvalues -- -101.66727 -14.50728 -14.50155 -14.43159 -14.42635
+ Alpha  occ. eigenvalues --  -10.34096 -10.33760 -10.32082 -10.31512 -10.30425
+ Alpha  occ. eigenvalues --  -10.29765 -10.29723 -10.28926 -10.28414 -10.28215
+ Alpha  occ. eigenvalues --  -10.27943 -10.27723 -10.27463 -10.27274 -10.27221
+ Alpha  occ. eigenvalues --  -10.27001 -10.26722 -10.26711 -10.26396 -10.26233
+ Alpha  occ. eigenvalues --   -9.53964  -7.24877  -7.24410  -7.24345  -3.91527
+ Alpha  occ. eigenvalues --   -2.16146  -2.15662  -2.11115  -1.07463  -1.06771
+ Alpha  occ. eigenvalues --   -0.95338  -0.94462  -0.88199  -0.86425  -0.85786
+ Alpha  occ. eigenvalues --   -0.81193  -0.79502  -0.78766  -0.77727  -0.77063
+ Alpha  occ. eigenvalues --   -0.75676  -0.75019  -0.68186  -0.67359  -0.65796
+ Alpha  occ. eigenvalues --   -0.65297  -0.64362  -0.63796  -0.60187  -0.58653
+ Alpha  occ. eigenvalues --   -0.55767  -0.55301  -0.53256  -0.52685  -0.51212
+ Alpha  occ. eigenvalues --   -0.50368  -0.50137  -0.49771  -0.49648  -0.48475
+ Alpha  occ. eigenvalues --   -0.47889  -0.47254  -0.46516  -0.45876  -0.45021
+ Alpha  occ. eigenvalues --   -0.43508  -0.41511  -0.41298  -0.40615  -0.40578
+ Alpha  occ. eigenvalues --   -0.39704  -0.39173  -0.38963  -0.38796  -0.37402
+ Alpha  occ. eigenvalues --   -0.36982  -0.36776  -0.35543  -0.35336  -0.34900
+ Alpha  occ. eigenvalues --   -0.33014  -0.32090  -0.31038  -0.29411  -0.28643
+ Alpha  occ. eigenvalues --   -0.27284  -0.25630  -0.25585  -0.25195  -0.24694
+ Alpha  occ. eigenvalues --   -0.23907  -0.23490  -0.23064  -0.20693
+ Alpha virt. eigenvalues --   -0.05819  -0.05222  -0.03739  -0.02852  -0.02276
+ Alpha virt. eigenvalues --   -0.02144  -0.02012  -0.01438  -0.01120  -0.00969
+ Alpha virt. eigenvalues --   -0.00404  -0.00288  -0.00140   0.00079   0.00578
+ Alpha virt. eigenvalues --    0.00876   0.01165   0.01379   0.01802   0.01945
+ Alpha virt. eigenvalues --    0.02286   0.03405   0.03638   0.03744   0.03963
+ Alpha virt. eigenvalues --    0.04174   0.04756   0.05416   0.05514   0.05812
+ Alpha virt. eigenvalues --    0.06301   0.06650   0.06799   0.07167   0.07396
+ Alpha virt. eigenvalues --    0.07478   0.07820   0.08030   0.08491   0.08782
+ Alpha virt. eigenvalues --    0.09381   0.09553   0.09929   0.10177   0.10577
+ Alpha virt. eigenvalues --    0.10634   0.10984   0.11047   0.11587   0.11664
+ Alpha virt. eigenvalues --    0.12325   0.12769   0.12945   0.13246   0.13612
+ Alpha virt. eigenvalues --    0.13785   0.13912   0.14101   0.14588   0.14945
+ Alpha virt. eigenvalues --    0.15212   0.15381   0.15428   0.15733   0.16034
+ Alpha virt. eigenvalues --    0.16334   0.16596   0.16869   0.17171   0.17217
+ Alpha virt. eigenvalues --    0.17657   0.17813   0.18111   0.18388   0.18583
+ Alpha virt. eigenvalues --    0.18708   0.19173   0.19204   0.19576   0.19806
+ Alpha virt. eigenvalues --    0.19908   0.20375   0.20583   0.21082   0.21250
+ Alpha virt. eigenvalues --    0.21680   0.21801   0.21971   0.22279   0.22522
+ Alpha virt. eigenvalues --    0.22749   0.23043   0.23549   0.23868   0.24191
+ Alpha virt. eigenvalues --    0.24362   0.24440   0.24777   0.25016   0.25355
+ Alpha virt. eigenvalues --    0.25398   0.25643   0.25907   0.26074   0.26378
+ Alpha virt. eigenvalues --    0.26545   0.26702   0.26988   0.27380   0.27787
+ Alpha virt. eigenvalues --    0.28003   0.28247   0.28719   0.29097   0.29789
+ Alpha virt. eigenvalues --    0.30117   0.30463   0.30607   0.30817   0.31092
+ Alpha virt. eigenvalues --    0.31706   0.31945   0.32417   0.32655   0.33804
+ Alpha virt. eigenvalues --    0.33958   0.35268   0.35618   0.35885   0.36120
+ Alpha virt. eigenvalues --    0.36633   0.36888   0.37302   0.38339   0.38959
+ Alpha virt. eigenvalues --    0.39455   0.39665   0.40383   0.41541   0.42634
+ Alpha virt. eigenvalues --    0.43207   0.44977   0.46003   0.47044   0.47321
+ Alpha virt. eigenvalues --    0.49234   0.50638   0.51252   0.52887   0.53613
+ Alpha virt. eigenvalues --    0.54005   0.54776   0.55886   0.57170   0.59179
+ Alpha virt. eigenvalues --    0.59380   0.60473   0.61675   0.63196   0.64278
+ Alpha virt. eigenvalues --    0.65060   0.65529   0.66153   0.66701   0.67290
+ Alpha virt. eigenvalues --    0.67658   0.68007   0.69221   0.69722   0.69777
+ Alpha virt. eigenvalues --    0.70236   0.70538   0.71462   0.71575   0.72013
+ Alpha virt. eigenvalues --    0.72541   0.72756   0.73003   0.73317   0.73604
+ Alpha virt. eigenvalues --    0.74410   0.74630   0.75390   0.75583   0.76864
+ Alpha virt. eigenvalues --    0.77185   0.78255   0.78708   0.80239   0.80417
+ Alpha virt. eigenvalues --    0.81077   0.82096   0.82463   0.82929   0.83072
+ Alpha virt. eigenvalues --    0.83702   0.84300   0.84918   0.85334   0.85840
+ Alpha virt. eigenvalues --    0.85913   0.86713   0.87024   0.87249   0.87493
+ Alpha virt. eigenvalues --    0.88495   0.89073   0.90253   0.91240   0.91506
+ Alpha virt. eigenvalues --    0.92543   0.93749   0.94271   0.94335   0.95107
+ Alpha virt. eigenvalues --    0.95791   0.96714   0.97091   0.97266   0.97930
+ Alpha virt. eigenvalues --    0.98749   1.00152   1.01385   1.02370   1.03414
+ Alpha virt. eigenvalues --    1.03792   1.04822   1.05975   1.06134   1.08464
+ Alpha virt. eigenvalues --    1.08912   1.10976   1.12275   1.12846   1.13715
+ Alpha virt. eigenvalues --    1.14974   1.15785   1.16277   1.17397   1.17567
+ Alpha virt. eigenvalues --    1.18357   1.19494   1.20044   1.20379   1.21562
+ Alpha virt. eigenvalues --    1.22033   1.23376   1.23750   1.24470   1.24685
+ Alpha virt. eigenvalues --    1.25684   1.26190   1.27076   1.27569   1.28705
+ Alpha virt. eigenvalues --    1.28874   1.29244   1.29851   1.30163   1.30764
+ Alpha virt. eigenvalues --    1.31374   1.33020   1.33168   1.33544   1.33866
+ Alpha virt. eigenvalues --    1.34881   1.35030   1.36125   1.36524   1.37200
+ Alpha virt. eigenvalues --    1.37871   1.38054   1.38338   1.38707   1.39493
+ Alpha virt. eigenvalues --    1.40166   1.41883   1.43547   1.44722   1.45113
+ Alpha virt. eigenvalues --    1.45837   1.47295   1.48612   1.50409   1.50779
+ Alpha virt. eigenvalues --    1.52353   1.54092   1.56301   1.57291   1.61168
+ Alpha virt. eigenvalues --    1.62100   1.65880   1.70642   1.73308   1.74383
+ Alpha virt. eigenvalues --    1.75918   1.76942   1.78940   1.79319   1.80248
+ Alpha virt. eigenvalues --    1.82051   1.82304   1.83035   1.83872   1.84744
+ Alpha virt. eigenvalues --    1.85372   1.85646   1.86648   1.86879   1.87730
+ Alpha virt. eigenvalues --    1.88351   1.88795   1.89441   1.89585   1.90221
+ Alpha virt. eigenvalues --    1.91550   1.93053   1.93640   1.94126   1.95949
+ Alpha virt. eigenvalues --    1.96681   1.97420   1.98445   1.98733   2.00318
+ Alpha virt. eigenvalues --    2.01301   2.02783   2.03615   2.04220   2.04860
+ Alpha virt. eigenvalues --    2.06946   2.07262   2.08853   2.09772   2.12487
+ Alpha virt. eigenvalues --    2.14277   2.14888   2.17087   2.18058   2.18508
+ Alpha virt. eigenvalues --    2.19150   2.21514   2.23990   2.24119   2.25496
+ Alpha virt. eigenvalues --    2.26916   2.27169   2.28055   2.28670   2.29241
+ Alpha virt. eigenvalues --    2.29980   2.31561   2.33347   2.33915   2.34306
+ Alpha virt. eigenvalues --    2.34416   2.35296   2.35686   2.36908   2.37109
+ Alpha virt. eigenvalues --    2.38907   2.39829   2.40641   2.41616   2.42387
+ Alpha virt. eigenvalues --    2.43676   2.44084   2.44531   2.45931   2.47166
+ Alpha virt. eigenvalues --    2.48585   2.48868   2.49397   2.50772   2.52989
+ Alpha virt. eigenvalues --    2.53880   2.54159   2.55113   2.55348   2.55689
+ Alpha virt. eigenvalues --    2.56983   2.57766   2.59884   2.61425   2.61631
+ Alpha virt. eigenvalues --    2.62386   2.63408   2.64968   2.66289   2.68679
+ Alpha virt. eigenvalues --    2.70583   2.71200   2.71785   2.72164   2.72444
+ Alpha virt. eigenvalues --    2.73118   2.74447   2.76192   2.76531   2.81072
+ Alpha virt. eigenvalues --    2.81836   2.82709   2.86674   2.89575   2.90641
+ Alpha virt. eigenvalues --    2.91392   2.93653   2.96899   2.97165   2.99481
+ Alpha virt. eigenvalues --    3.02327   3.07002   3.07784   3.09618   3.10893
+ Alpha virt. eigenvalues --    3.14886   3.17249   3.19451   3.21614   3.24201
+ Alpha virt. eigenvalues --    3.24812   3.25059   3.29016   3.30275   3.32387
+ Alpha virt. eigenvalues --    3.34957   3.35814   3.37135   3.39292   3.44995
+ Alpha virt. eigenvalues --    3.46495   3.57452   3.61734   3.76656   3.81516
+ Alpha virt. eigenvalues --    3.82241  12.23531
+  Beta  occ. eigenvalues -- -101.66672 -14.50715 -14.50138 -14.42933 -14.42270
+  Beta  occ. eigenvalues --  -10.34090 -10.33758 -10.32080 -10.31511 -10.30410
+  Beta  occ. eigenvalues --  -10.29748 -10.29731 -10.28930 -10.28416 -10.28206
+  Beta  occ. eigenvalues --  -10.27944 -10.27727 -10.27464 -10.27300 -10.27218
+  Beta  occ. eigenvalues --  -10.27029 -10.26674 -10.26659 -10.26266 -10.25560
+  Beta  occ. eigenvalues --   -9.53893  -7.24744  -7.24292  -7.24280  -3.88352
+  Beta  occ. eigenvalues --   -2.12027  -2.10816  -2.08816  -1.07374  -1.06655
+  Beta  occ. eigenvalues --   -0.95133  -0.94153  -0.87849  -0.86398  -0.85752
+  Beta  occ. eigenvalues --   -0.81123  -0.79412  -0.78350  -0.77635  -0.76957
+  Beta  occ. eigenvalues --   -0.75319  -0.74912  -0.68057  -0.67196  -0.65675
+  Beta  occ. eigenvalues --   -0.65084  -0.64271  -0.63643  -0.59738  -0.58478
+  Beta  occ. eigenvalues --   -0.55651  -0.55183  -0.53120  -0.52509  -0.51049
+  Beta  occ. eigenvalues --   -0.50309  -0.50077  -0.49701  -0.49432  -0.48406
+  Beta  occ. eigenvalues --   -0.47825  -0.47188  -0.46447  -0.45595  -0.44710
+  Beta  occ. eigenvalues --   -0.43339  -0.41236  -0.40963  -0.40494  -0.40032
+  Beta  occ. eigenvalues --   -0.39415  -0.38864  -0.38769  -0.37788  -0.36711
+  Beta  occ. eigenvalues --   -0.36671  -0.35519  -0.34999  -0.34566  -0.34041
+  Beta  occ. eigenvalues --   -0.31550  -0.31092  -0.30555  -0.29261  -0.25949
+  Beta  occ. eigenvalues --   -0.24991  -0.24938  -0.24366  -0.23693  -0.23188
+  Beta  occ. eigenvalues --   -0.22816  -0.22438
+  Beta virt. eigenvalues --   -0.12026  -0.09267  -0.05763  -0.05031  -0.03760
+  Beta virt. eigenvalues --   -0.02515  -0.02137  -0.01967  -0.01884  -0.01394
+  Beta virt. eigenvalues --   -0.00989  -0.00864  -0.00335  -0.00026   0.00048
+  Beta virt. eigenvalues --    0.00162   0.00636   0.00981   0.01371   0.01538
+  Beta virt. eigenvalues --    0.01808   0.02002   0.02751   0.03417   0.03715
+  Beta virt. eigenvalues --    0.03907   0.03980   0.04260   0.04762   0.05429
+  Beta virt. eigenvalues --    0.05565   0.05827   0.06356   0.06656   0.06830
+  Beta virt. eigenvalues --    0.07200   0.07420   0.07521   0.07772   0.08040
+  Beta virt. eigenvalues --    0.08528   0.08806   0.09332   0.09557   0.10040
+  Beta virt. eigenvalues --    0.10155   0.10609   0.10655   0.10983   0.11192
+  Beta virt. eigenvalues --    0.11620   0.11695   0.12366   0.12772   0.13045
+  Beta virt. eigenvalues --    0.13288   0.13660   0.13822   0.13945   0.14133
+  Beta virt. eigenvalues --    0.14659   0.14999   0.15306   0.15419   0.15476
+  Beta virt. eigenvalues --    0.15768   0.16063   0.16277   0.16665   0.16897
+  Beta virt. eigenvalues --    0.17237   0.17254   0.17687   0.17834   0.18126
+  Beta virt. eigenvalues --    0.18416   0.18615   0.18732   0.19166   0.19221
+  Beta virt. eigenvalues --    0.19588   0.19872   0.19929   0.20454   0.20740
+  Beta virt. eigenvalues --    0.21131   0.21293   0.21820   0.21904   0.22043
+  Beta virt. eigenvalues --    0.22395   0.22567   0.22830   0.23071   0.23588
+  Beta virt. eigenvalues --    0.23885   0.24220   0.24398   0.24475   0.24818
+  Beta virt. eigenvalues --    0.25043   0.25358   0.25407   0.25775   0.25921
+  Beta virt. eigenvalues --    0.26083   0.26445   0.26558   0.26693   0.27009
+  Beta virt. eigenvalues --    0.27408   0.27814   0.28088   0.28289   0.28806
+  Beta virt. eigenvalues --    0.29109   0.29683   0.30171   0.30434   0.30617
+  Beta virt. eigenvalues --    0.30858   0.31192   0.31909   0.32014   0.32543
+  Beta virt. eigenvalues --    0.32798   0.33917   0.34013   0.35285   0.35722
+  Beta virt. eigenvalues --    0.35933   0.36220   0.36727   0.36968   0.37311
+  Beta virt. eigenvalues --    0.38396   0.38990   0.39512   0.40023   0.40480
+  Beta virt. eigenvalues --    0.41634   0.42776   0.43497   0.45133   0.46134
+  Beta virt. eigenvalues --    0.47075   0.47579   0.49358   0.50725   0.51419
+  Beta virt. eigenvalues --    0.53012   0.53828   0.54169   0.54908   0.56002
+  Beta virt. eigenvalues --    0.57311   0.59610   0.59920   0.60924   0.62143
+  Beta virt. eigenvalues --    0.63451   0.64376   0.65168   0.65712   0.66299
+  Beta virt. eigenvalues --    0.66756   0.67439   0.67805   0.68122   0.69317
+  Beta virt. eigenvalues --    0.69729   0.69934   0.70270   0.70651   0.71468
+  Beta virt. eigenvalues --    0.71599   0.72053   0.72628   0.72873   0.73068
+  Beta virt. eigenvalues --    0.73415   0.73681   0.74454   0.74723   0.75498
+  Beta virt. eigenvalues --    0.75639   0.76948   0.77210   0.78399   0.78879
+  Beta virt. eigenvalues --    0.80347   0.80638   0.81151   0.82158   0.82510
+  Beta virt. eigenvalues --    0.82948   0.83158   0.83789   0.84374   0.84859
+  Beta virt. eigenvalues --    0.85305   0.85961   0.86085   0.86781   0.87008
+  Beta virt. eigenvalues --    0.87287   0.87538   0.88844   0.89128   0.90379
+  Beta virt. eigenvalues --    0.91209   0.91419   0.92868   0.93836   0.94352
+  Beta virt. eigenvalues --    0.94396   0.95126   0.95886   0.96794   0.97132
+  Beta virt. eigenvalues --    0.97315   0.97970   0.98998   1.00220   1.01640
+  Beta virt. eigenvalues --    1.02861   1.03659   1.04076   1.05021   1.06004
+  Beta virt. eigenvalues --    1.06351   1.08574   1.09026   1.11308   1.12331
+  Beta virt. eigenvalues --    1.12977   1.13797   1.15110   1.15913   1.16421
+  Beta virt. eigenvalues --    1.17440   1.17617   1.18350   1.19586   1.20127
+  Beta virt. eigenvalues --    1.20506   1.21670   1.22427   1.23663   1.24168
+  Beta virt. eigenvalues --    1.24536   1.24839   1.25761   1.26352   1.27189
+  Beta virt. eigenvalues --    1.27644   1.28814   1.28946   1.29450   1.30049
+  Beta virt. eigenvalues --    1.30330   1.30928   1.31658   1.33069   1.33228
+  Beta virt. eigenvalues --    1.33633   1.33945   1.34928   1.35023   1.36154
+  Beta virt. eigenvalues --    1.36604   1.37273   1.37893   1.38094   1.38409
+  Beta virt. eigenvalues --    1.38736   1.39576   1.40250   1.41991   1.43641
+  Beta virt. eigenvalues --    1.44797   1.45349   1.46051   1.47642   1.49142
+  Beta virt. eigenvalues --    1.50502   1.51719   1.52558   1.54132   1.56323
+  Beta virt. eigenvalues --    1.57479   1.61179   1.62316   1.65911   1.70717
+  Beta virt. eigenvalues --    1.73896   1.74542   1.76473   1.77452   1.79214
+  Beta virt. eigenvalues --    1.79451   1.80319   1.82240   1.82606   1.83242
+  Beta virt. eigenvalues --    1.83948   1.84969   1.85487   1.85749   1.86658
+  Beta virt. eigenvalues --    1.86926   1.87964   1.88440   1.88937   1.89538
+  Beta virt. eigenvalues --    1.89733   1.90424   1.91793   1.93051   1.93652
+  Beta virt. eigenvalues --    1.94260   1.96003   1.96739   1.97502   1.98551
+  Beta virt. eigenvalues --    1.98823   2.00432   2.01371   2.02805   2.03655
+  Beta virt. eigenvalues --    2.04363   2.04930   2.07345   2.07377   2.09253
+  Beta virt. eigenvalues --    2.10004   2.12857   2.14525   2.15335   2.17206
+  Beta virt. eigenvalues --    2.18128   2.18596   2.19373   2.21554   2.24061
+  Beta virt. eigenvalues --    2.24257   2.25563   2.27085   2.27368   2.28239
+  Beta virt. eigenvalues --    2.29294   2.29504   2.30196   2.31782   2.33474
+  Beta virt. eigenvalues --    2.34041   2.34388   2.34492   2.35330   2.35721
+  Beta virt. eigenvalues --    2.37007   2.37347   2.39037   2.39894   2.40739
+  Beta virt. eigenvalues --    2.41718   2.42596   2.43886   2.44113   2.44567
+  Beta virt. eigenvalues --    2.45924   2.47145   2.48547   2.48868   2.49417
+  Beta virt. eigenvalues --    2.50939   2.53089   2.53950   2.54224   2.55190
+  Beta virt. eigenvalues --    2.55397   2.55749   2.57030   2.57846   2.59922
+  Beta virt. eigenvalues --    2.61520   2.61714   2.62522   2.63802   2.65290
+  Beta virt. eigenvalues --    2.66308   2.68870   2.70677   2.71316   2.71860
+  Beta virt. eigenvalues --    2.72245   2.72508   2.73149   2.74620   2.76364
+  Beta virt. eigenvalues --    2.76898   2.81224   2.82373   2.83262   2.87195
+  Beta virt. eigenvalues --    2.89737   2.90734   2.91468   2.94060   2.97120
+  Beta virt. eigenvalues --    2.97431   2.99829   3.02574   3.07241   3.08043
+  Beta virt. eigenvalues --    3.09978   3.11113   3.15206   3.17331   3.20018
+  Beta virt. eigenvalues --    3.21665   3.24198   3.24838   3.25115   3.29122
+  Beta virt. eigenvalues --    3.30375   3.32549   3.35051   3.35932   3.37538
+  Beta virt. eigenvalues --    3.39289   3.44907   3.46503   3.57532   3.61870
+  Beta virt. eigenvalues --    3.76838   3.81528   3.82283  12.22546
+          Condensed to atoms (all electrons):
+               1          2          3          4          5          6
+     1  Pt  17.576509   0.283985  -0.015291   0.264369   0.052828   0.277267
+     2  C    0.283985  19.369539  -1.820835  -0.627625  -4.412216   3.453888
+     3  C   -0.015291  -1.820835   8.950016  -1.866209   0.541035  -1.602427
+     4  C    0.264369  -0.627625  -1.866209  18.400393  -1.525485   3.655350
+     5  C    0.052828  -4.412216   0.541035  -1.525485  11.669697  -0.861641
+     6  C    0.277267   3.453888  -1.602427   3.655350  -0.861641  15.495433
+     7  C    0.048209  -2.389162   0.522548  -5.712936   0.326438  -2.275543
+     8  C   -0.391866  -1.979391   0.536110  -2.273462   2.335142  -2.122483
+     9  C   -0.111905  -0.752826   0.488609  -0.695375  -1.404214  -3.812676
+    10  N   -0.006706   0.115653  -0.010481   0.029093   0.064245  -0.122750
+    11  N    0.194755  -0.196236   0.068136  -0.071739  -0.144835  -0.403075
+    12  C   -0.238145  -0.751450  -0.003880  -0.607707   0.233091  -0.292425
+    13  C    0.012355   0.115591  -0.033127   0.025033   0.087342   0.042121
+    14  C   -0.005339  -0.070070   0.005735  -0.011289  -0.156705   0.045418
+    15  C    0.000952   0.036511  -0.011947   0.004219  -0.010875  -0.084630
+    16  C    0.036258  -0.651743   0.057134  -0.203316  -0.414415   0.233723
+    17  C   -0.373968  -2.277272   0.433709  -3.563348   0.635496  -1.013881
+    18  C    0.105112  -0.642045  -0.158124   1.341801  -0.791782  -3.804880
+    19  N    0.229314  -0.006033   0.034254  -0.028416  -0.145081  -0.345684
+    20  C   -0.184770  -0.334881  -0.144648   0.118373   0.133215  -0.162832
+    21  N   -0.003030   0.004996  -0.013359   0.005945   0.009831  -0.101026
+    22  C   -0.018640   0.019530  -0.017313   0.038655   0.015081   0.163762
+    23  C    0.021881  -0.014464  -0.006096  -0.006829  -0.034019  -0.140506
+    24  C   -0.146382   0.009773   0.000245  -0.017463   0.067166   0.197131
+    25  C    0.168002  -0.186060  -0.023775  -0.258903  -0.189371  -0.445531
+    26  Cl   0.103947  -0.004313  -0.001394  -0.002713  -0.020465   0.035309
+    27  H   -0.000346  -0.011182   0.049515   0.034593   0.122168  -0.030294
+    28  H    0.000146   0.003924   0.223010   0.025873   0.033077  -0.000283
+    29  H   -0.000065   0.043797   0.036624   0.055682   0.039959  -0.031481
+    30  H   -0.000421  -0.013237   0.010888  -0.003841   0.020483   0.018366
+    31  H   -0.000020   0.001325   0.000446  -0.000041   0.000662  -0.002733
+    32  H    0.000001   0.000005  -0.000002   0.000001   0.000179  -0.000076
+    33  H    0.000137  -0.000012  -0.000001   0.000000   0.000117   0.000049
+    34  H    0.001657   0.000872  -0.000099   0.000146   0.003413  -0.003651
+    35  H   -0.000615  -0.002168   0.016776  -0.002937   0.005946   0.013053
+    36  H    0.000002  -0.000060   0.000306   0.001187   0.000149  -0.001710
+    37  H   -0.000225   0.000001  -0.000002  -0.000036   0.000011   0.000122
+    38  H    0.000533  -0.000000  -0.000001   0.000004  -0.000012  -0.000107
+    39  H    0.013597   0.000159  -0.000030  -0.000197   0.000366  -0.003758
+               7          8          9         10         11         12
+     1  Pt   0.048209  -0.391866  -0.111905  -0.006706   0.194755  -0.238145
+     2  C   -2.389162  -1.979391  -0.752826   0.115653  -0.196236  -0.751450
+     3  C    0.522548   0.536110   0.488609  -0.010481   0.068136  -0.003880
+     4  C   -5.712936  -2.273462  -0.695375   0.029093  -0.071739  -0.607707
+     5  C    0.326438   2.335142  -1.404214   0.064245  -0.144835   0.233091
+     6  C   -2.275543  -2.122483  -3.812676  -0.122750  -0.403075  -0.292425
+     7  C   12.869011   0.532548  -0.343426  -0.027082   0.031060   0.479028
+     8  C    0.532548  13.951426  -2.097741   0.064740   0.200493  -0.409041
+     9  C   -0.343426  -2.097741  15.043560   0.631104   0.255180  -0.265748
+    10  N   -0.027082   0.064740   0.631104   6.832448  -0.203676   0.346819
+    11  N    0.031060   0.200493   0.255180  -0.203676   7.373769   0.223514
+    12  C    0.479028  -0.409041  -0.265748   0.346819   0.223514  13.397310
+    13  C   -0.038853   0.366786  -0.485912   0.208302   0.084993   0.038979
+    14  C    0.008515  -0.344781   0.165893  -0.070710  -0.045930  -1.134527
+    15  C   -0.010767  -0.046831   0.046176  -0.131182   0.164725   0.883743
+    16  C    0.178161  -2.677502  -0.719307  -0.584327  -0.250836  -6.614290
+    17  C    2.445183   0.097079  -0.117898  -0.021851   0.049915   0.220643
+    18  C   -0.710765  -0.456686  -0.118377  -0.000624   0.020501  -0.025363
+    19  N   -0.051141   0.047507   0.047943   0.002844   0.013879   0.013800
+    20  C   -0.027458   0.099209   0.003251   0.003086   0.011083  -0.025522
+    21  N    0.023453  -0.005046   0.000900   0.000027   0.001668   0.002542
+    22  C    0.018474  -0.006951  -0.000756   0.000009  -0.000097   0.000995
+    23  C   -0.043830  -0.001171  -0.000786   0.000007   0.000555  -0.001064
+    24  C   -0.118811   0.015078   0.004252   0.000000  -0.002587   0.004085
+    25  C    0.343279   0.037192  -0.000062  -0.000738   0.007218  -0.031847
+    26  Cl  -0.010144  -0.006131   0.013662  -0.003641  -0.036812   0.194861
+    27  H    0.038292   0.056910   0.006159  -0.000205   0.000910   0.017409
+    28  H    0.036058  -0.001645  -0.002566   0.000019   0.000030  -0.000027
+    29  H    0.082767   0.013215   0.002974  -0.000003  -0.000013   0.000259
+    30  H    0.007469   0.052873   0.235407  -0.067583   0.006177   0.037287
+    31  H    0.000138  -0.070916   0.106228  -0.081019  -0.006874   0.030050
+    32  H   -0.000002   0.000996  -0.009821  -0.006839   0.000026   0.031542
+    33  H    0.000001   0.005433  -0.001576   0.003799  -0.000490   0.033430
+    34  H   -0.000143   0.018171   0.002771   0.008944  -0.011967   0.156002
+    35  H    0.006410   0.001451   0.000091   0.000000  -0.000010   0.000013
+    36  H    0.000250   0.000017   0.000001   0.000000   0.000000   0.000000
+    37  H    0.000108  -0.000000   0.000000  -0.000000   0.000000   0.000000
+    38  H    0.000207  -0.000000  -0.000000  -0.000000  -0.000000   0.000000
+    39  H   -0.000004   0.000002  -0.000002   0.000002   0.000138   0.000384
+              13         14         15         16         17         18
+     1  Pt   0.012355  -0.005339   0.000952   0.036258  -0.373968   0.105112
+     2  C    0.115591  -0.070070   0.036511  -0.651743  -2.277272  -0.642045
+     3  C   -0.033127   0.005735  -0.011947   0.057134   0.433709  -0.158124
+     4  C    0.025033  -0.011289   0.004219  -0.203316  -3.563348   1.341801
+     5  C    0.087342  -0.156705  -0.010875  -0.414415   0.635496  -0.791782
+     6  C    0.042121   0.045418  -0.084630   0.233723  -1.013881  -3.804880
+     7  C   -0.038853   0.008515  -0.010767   0.178161   2.445183  -0.710765
+     8  C    0.366786  -0.344781  -0.046831  -2.677502   0.097079  -0.456686
+     9  C   -0.485912   0.165893   0.046176  -0.719307  -0.117898  -0.118377
+    10  N    0.208302  -0.070710  -0.131182  -0.584327  -0.021851  -0.000624
+    11  N    0.084993  -0.045930   0.164725  -0.250836   0.049915   0.020501
+    12  C    0.038979  -1.134527   0.883743  -6.614290   0.220643  -0.025363
+    13  C    6.326671  -0.430645   0.468484  -1.077136  -0.012341  -0.000542
+    14  C   -0.430645   6.604853  -0.328380   1.502074   0.008280  -0.000174
+    15  C    0.468484  -0.328380   8.901730  -3.661147  -0.006908   0.000024
+    16  C   -1.077136   1.502074  -3.661147  20.390186   0.163316  -0.004890
+    17  C   -0.012341   0.008280  -0.006908   0.163316  16.901137  -4.330283
+    18  C   -0.000542  -0.000174   0.000024  -0.004890  -4.330283  14.894259
+    19  N    0.000286   0.000391  -0.000709   0.007826   0.176509   0.097688
+    20  C    0.001904  -0.002107  -0.000550  -0.084213  -1.650571   0.362881
+    21  N    0.000022   0.000002  -0.000052  -0.001026  -0.048027   0.641159
+    22  C    0.000005  -0.000008   0.000003  -0.000796   0.797900  -0.566245
+    23  C   -0.000005   0.000002   0.000010   0.000617  -0.930143   0.462003
+    24  C    0.000002   0.000037  -0.000107  -0.001294   0.502286  -0.370102
+    25  C   -0.000772   0.001080   0.000847   0.060453  -2.582174   0.025088
+    26  Cl   0.000797  -0.007934  -0.064980  -0.150202  -0.006863  -0.003600
+    27  H   -0.002449  -0.000230  -0.000088   0.002117   0.014504   0.002633
+    28  H    0.000004  -0.000001   0.000000   0.000005   0.001802  -0.000683
+    29  H    0.000007   0.000001   0.000000   0.000020   0.087975  -0.036444
+    30  H   -0.024093   0.011481  -0.005656   0.037668   0.001221   0.000081
+    31  H    0.376017  -0.026946   0.018034  -0.028857  -0.000001   0.000000
+    32  H    0.078225   0.191167   0.084575  -0.040710  -0.000000   0.000000
+    33  H   -0.020098   0.062264   0.207055   0.033800  -0.000000  -0.000000
+    34  H   -0.002190   0.004581   0.113453   0.023696  -0.000124   0.000009
+    35  H    0.000000   0.000000  -0.000000   0.000002   0.104082   0.209304
+    36  H    0.000000   0.000000  -0.000000  -0.000000  -0.059800   0.078993
+    37  H    0.000000  -0.000000  -0.000000   0.000000   0.005004  -0.008796
+    38  H   -0.000000  -0.000000   0.000000  -0.000000   0.003437  -0.000667
+    39  H    0.000001  -0.000001  -0.000027  -0.000378  -0.007053   0.005207
+              19         20         21         22         23         24
+     1  Pt   0.229314  -0.184770  -0.003030  -0.018640   0.021881  -0.146382
+     2  C   -0.006033  -0.334881   0.004996   0.019530  -0.014464   0.009773
+     3  C    0.034254  -0.144648  -0.013359  -0.017313  -0.006096   0.000245
+     4  C   -0.028416   0.118373   0.005945   0.038655  -0.006829  -0.017463
+     5  C   -0.145081   0.133215   0.009831   0.015081  -0.034019   0.067166
+     6  C   -0.345684  -0.162832  -0.101026   0.163762  -0.140506   0.197131
+     7  C   -0.051141  -0.027458   0.023453   0.018474  -0.043830  -0.118811
+     8  C    0.047507   0.099209  -0.005046  -0.006951  -0.001171   0.015078
+     9  C    0.047943   0.003251   0.000900  -0.000756  -0.000786   0.004252
+    10  N    0.002844   0.003086   0.000027   0.000009   0.000007   0.000000
+    11  N    0.013879   0.011083   0.001668  -0.000097   0.000555  -0.002587
+    12  C    0.013800  -0.025522   0.002542   0.000995  -0.001064   0.004085
+    13  C    0.000286   0.001904   0.000022   0.000005  -0.000005   0.000002
+    14  C    0.000391  -0.002107   0.000002  -0.000008   0.000002   0.000037
+    15  C   -0.000709  -0.000550  -0.000052   0.000003   0.000010  -0.000107
+    16  C    0.007826  -0.084213  -0.001026  -0.000796   0.000617  -0.001294
+    17  C    0.176509  -1.650571  -0.048027   0.797900  -0.930143   0.502286
+    18  C    0.097688   0.362881   0.641159  -0.566245   0.462003  -0.370102
+    19  N    7.246269  -0.055787  -0.211063   0.032867   0.020238  -0.059202
+    20  C   -0.055787  11.501919   0.566219   0.109827  -0.628719   1.121606
+    21  N   -0.211063   0.566219   6.791347   0.181303  -0.048758  -0.149242
+    22  C    0.032867   0.109827   0.181303   7.005288  -1.076090   1.013909
+    23  C    0.020238  -0.628719  -0.048758  -1.076090   6.895647  -0.702601
+    24  C   -0.059202   1.121606  -0.149242   1.013909  -0.702601   8.099498
+    25  C    0.315135  -5.073680  -0.552009  -2.023938   1.990797  -3.431741
+    26  Cl   0.021861  -0.059762   0.000705  -0.000862   0.001561  -0.013750
+    27  H   -0.000059   0.000325  -0.000002   0.000005   0.000001  -0.000001
+    28  H    0.000065   0.000183   0.000010  -0.000002  -0.000001   0.000001
+    29  H    0.000435   0.008611   0.000215  -0.001089  -0.000282   0.000021
+    30  H   -0.000021  -0.000009   0.000000   0.000000   0.000000  -0.000000
+    31  H    0.000000   0.000000   0.000000   0.000000  -0.000000   0.000000
+    32  H    0.000000   0.000000   0.000000   0.000000   0.000000  -0.000000
+    33  H   -0.000000  -0.000000  -0.000000   0.000000  -0.000000   0.000000
+    34  H    0.000023   0.000139   0.000000   0.000001  -0.000001   0.000007
+    35  H    0.003032   0.020390  -0.061031  -0.012753   0.001714  -0.000879
+    36  H   -0.007072   0.031107  -0.077306   0.369838  -0.015083   0.016400
+    37  H   -0.000027   0.037815  -0.005530   0.097495   0.180729   0.096121
+    38  H   -0.000314   0.013632   0.004118  -0.025128   0.073635   0.195817
+    39  H   -0.011815   0.113188   0.010779  -0.009531   0.012672  -0.000698
+              25         26         27         28         29         30
+     1  Pt   0.168002   0.103947  -0.000346   0.000146  -0.000065  -0.000421
+     2  C   -0.186060  -0.004313  -0.011182   0.003924   0.043797  -0.013237
+     3  C   -0.023775  -0.001394   0.049515   0.223010   0.036624   0.010888
+     4  C   -0.258903  -0.002713   0.034593   0.025873   0.055682  -0.003841
+     5  C   -0.189371  -0.020465   0.122168   0.033077   0.039959   0.020483
+     6  C   -0.445531   0.035309  -0.030294  -0.000283  -0.031481   0.018366
+     7  C    0.343279  -0.010144   0.038292   0.036058   0.082767   0.007469
+     8  C    0.037192  -0.006131   0.056910  -0.001645   0.013215   0.052873
+     9  C   -0.000062   0.013662   0.006159  -0.002566   0.002974   0.235407
+    10  N   -0.000738  -0.003641  -0.000205   0.000019  -0.000003  -0.067583
+    11  N    0.007218  -0.036812   0.000910   0.000030  -0.000013   0.006177
+    12  C   -0.031847   0.194861   0.017409  -0.000027   0.000259   0.037287
+    13  C   -0.000772   0.000797  -0.002449   0.000004   0.000007  -0.024093
+    14  C    0.001080  -0.007934  -0.000230  -0.000001   0.000001   0.011481
+    15  C    0.000847  -0.064980  -0.000088   0.000000   0.000000  -0.005656
+    16  C    0.060453  -0.150202   0.002117   0.000005   0.000020   0.037668
+    17  C   -2.582174  -0.006863   0.014504   0.001802   0.087975   0.001221
+    18  C    0.025088  -0.003600   0.002633  -0.000683  -0.036444   0.000081
+    19  N    0.315135   0.021861  -0.000059   0.000065   0.000435  -0.000021
+    20  C   -5.073680  -0.059762   0.000325   0.000183   0.008611  -0.000009
+    21  N   -0.552009   0.000705  -0.000002   0.000010   0.000215   0.000000
+    22  C   -2.023938  -0.000862   0.000005  -0.000002  -0.001089   0.000000
+    23  C    1.990797   0.001561   0.000001  -0.000001  -0.000282   0.000000
+    24  C   -3.431741  -0.013750  -0.000001   0.000001   0.000021  -0.000000
+    25  C   17.504974   0.066826   0.000028   0.000018   0.000049   0.000000
+    26  Cl   0.066826  17.316377  -0.000003   0.000000   0.000002   0.000008
+    27  H    0.000028  -0.000003   0.552691  -0.004525  -0.000124  -0.000740
+    28  H    0.000018   0.000000  -0.004525   0.525860  -0.004268   0.000000
+    29  H    0.000049   0.000002  -0.000124  -0.004268   0.543092  -0.000000
+    30  H    0.000000   0.000008  -0.000740   0.000000  -0.000000   0.479688
+    31  H   -0.000000  -0.000015   0.000001   0.000000   0.000000   0.001185
+    32  H   -0.000000   0.000024   0.000000   0.000000  -0.000000  -0.000006
+    33  H   -0.000000   0.000280  -0.000000   0.000000   0.000000   0.000000
+    34  H   -0.000101  -0.000031   0.000000   0.000000   0.000000   0.000001
+    35  H    0.025035   0.000001  -0.000000   0.000000  -0.000245   0.000000
+    36  H   -0.020663   0.000000   0.000000   0.000000   0.000000  -0.000000
+    37  H   -0.073105   0.000001  -0.000000   0.000000   0.000000  -0.000000
+    38  H    0.059541  -0.000012   0.000000   0.000000  -0.000000  -0.000000
+    39  H    0.189770  -0.000810  -0.000000   0.000000   0.000000   0.000000
+              31         32         33         34         35         36
+     1  Pt  -0.000020   0.000001   0.000137   0.001657  -0.000615   0.000002
+     2  C    0.001325   0.000005  -0.000012   0.000872  -0.002168  -0.000060
+     3  C    0.000446  -0.000002  -0.000001  -0.000099   0.016776   0.000306
+     4  C   -0.000041   0.000001   0.000000   0.000146  -0.002937   0.001187
+     5  C    0.000662   0.000179   0.000117   0.003413   0.005946   0.000149
+     6  C   -0.002733  -0.000076   0.000049  -0.003651   0.013053  -0.001710
+     7  C    0.000138  -0.000002   0.000001  -0.000143   0.006410   0.000250
+     8  C   -0.070916   0.000996   0.005433   0.018171   0.001451   0.000017
+     9  C    0.106228  -0.009821  -0.001576   0.002771   0.000091   0.000001
+    10  N   -0.081019  -0.006839   0.003799   0.008944   0.000000   0.000000
+    11  N   -0.006874   0.000026  -0.000490  -0.011967  -0.000010   0.000000
+    12  C    0.030050   0.031542   0.033430   0.156002   0.000013   0.000000
+    13  C    0.376017   0.078225  -0.020098  -0.002190   0.000000   0.000000
+    14  C   -0.026946   0.191167   0.062264   0.004581   0.000000   0.000000
+    15  C    0.018034   0.084575   0.207055   0.113453  -0.000000  -0.000000
+    16  C   -0.028857  -0.040710   0.033800   0.023696   0.000002  -0.000000
+    17  C   -0.000001  -0.000000  -0.000000  -0.000124   0.104082  -0.059800
+    18  C    0.000000   0.000000  -0.000000   0.000009   0.209304   0.078993
+    19  N    0.000000   0.000000  -0.000000   0.000023   0.003032  -0.007072
+    20  C    0.000000   0.000000  -0.000000   0.000139   0.020390   0.031107
+    21  N    0.000000   0.000000  -0.000000   0.000000  -0.061031  -0.077306
+    22  C    0.000000   0.000000   0.000000   0.000001  -0.012753   0.369838
+    23  C   -0.000000   0.000000  -0.000000  -0.000001   0.001714  -0.015083
+    24  C    0.000000  -0.000000   0.000000   0.000007  -0.000879   0.016400
+    25  C   -0.000000  -0.000000  -0.000000  -0.000101   0.025035  -0.020663
+    26  Cl  -0.000015   0.000024   0.000280  -0.000031   0.000001   0.000000
+    27  H    0.000001   0.000000  -0.000000   0.000000  -0.000000   0.000000
+    28  H    0.000000   0.000000   0.000000   0.000000   0.000000   0.000000
+    29  H    0.000000  -0.000000   0.000000   0.000000  -0.000245   0.000000
+    30  H    0.001185  -0.000006   0.000000   0.000001   0.000000  -0.000000
+    31  H    0.496985  -0.003079  -0.000127   0.000015   0.000000   0.000000
+    32  H   -0.003079   0.492360  -0.004194  -0.000122  -0.000000   0.000000
+    33  H   -0.000127  -0.004194   0.505794  -0.005543   0.000000  -0.000000
+    34  H    0.000015  -0.000122  -0.005543   0.528023  -0.000000  -0.000000
+    35  H    0.000000  -0.000000   0.000000  -0.000000   0.468392   0.001180
+    36  H    0.000000   0.000000  -0.000000  -0.000000   0.001180   0.491562
+    37  H    0.000000   0.000000  -0.000000   0.000000  -0.000005  -0.003249
+    38  H   -0.000000  -0.000000  -0.000000   0.000000   0.000000  -0.000117
+    39  H    0.000000   0.000000   0.000000  -0.000000   0.000001   0.000014
+              37         38         39
+     1  Pt  -0.000225   0.000533   0.013597
+     2  C    0.000001  -0.000000   0.000159
+     3  C   -0.000002  -0.000001  -0.000030
+     4  C   -0.000036   0.000004  -0.000197
+     5  C    0.000011  -0.000012   0.000366
+     6  C    0.000122  -0.000107  -0.003758
+     7  C    0.000108   0.000207  -0.000004
+     8  C   -0.000000  -0.000000   0.000002
+     9  C    0.000000  -0.000000  -0.000002
+    10  N   -0.000000  -0.000000   0.000002
+    11  N    0.000000  -0.000000   0.000138
+    12  C    0.000000   0.000000   0.000384
+    13  C    0.000000  -0.000000   0.000001
+    14  C   -0.000000  -0.000000  -0.000001
+    15  C   -0.000000   0.000000  -0.000027
+    16  C    0.000000  -0.000000  -0.000378
+    17  C    0.005004   0.003437  -0.007053
+    18  C   -0.008796  -0.000667   0.005207
+    19  N   -0.000027  -0.000314  -0.011815
+    20  C    0.037815   0.013632   0.113188
+    21  N   -0.005530   0.004118   0.010779
+    22  C    0.097495  -0.025128  -0.009531
+    23  C    0.180729   0.073635   0.012672
+    24  C    0.096121   0.195817  -0.000698
+    25  C   -0.073105   0.059541   0.189770
+    26  Cl   0.000001  -0.000012  -0.000810
+    27  H   -0.000000   0.000000  -0.000000
+    28  H    0.000000   0.000000   0.000000
+    29  H    0.000000  -0.000000   0.000000
+    30  H   -0.000000  -0.000000   0.000000
+    31  H    0.000000  -0.000000   0.000000
+    32  H    0.000000  -0.000000   0.000000
+    33  H   -0.000000  -0.000000   0.000000
+    34  H    0.000000   0.000000  -0.000000
+    35  H   -0.000005   0.000000   0.000001
+    36  H   -0.003249  -0.000117   0.000014
+    37  H    0.489929  -0.004275  -0.000122
+    38  H   -0.004275   0.498315  -0.004288
+    39  H   -0.000122  -0.004288   0.521750
+          Atomic-Atomic Spin Densities.
+               1          2          3          4          5          6
+     1  Pt   1.474193   0.066496   0.001536   0.045303   0.051587   0.011804
+     2  C    0.066496   2.525516  -0.264325   1.072243  -0.909142   1.215452
+     3  C    0.001536  -0.264325   0.150901  -0.293489   0.084100  -0.251046
+     4  C    0.045303   1.072243  -0.293489   1.255170  -0.679911   0.955348
+     5  C    0.051587  -0.909142   0.084100  -0.679911   1.200037  -0.241240
+     6  C    0.011804   1.215452  -0.251046   0.955348  -0.241240   2.318452
+     7  C    0.069230  -0.854396   0.015497  -0.343109   0.343413  -0.303339
+     8  C   -0.076270  -0.817379   0.150688  -0.512166   0.419890  -0.625662
+     9  C   -0.043697  -0.798675   0.185985  -0.260736  -0.436688  -0.813389
+    10  N   -0.001836   0.004405  -0.002910   0.001316   0.000382   0.013067
+    11  N   -0.065910  -0.054686   0.018934  -0.027730  -0.134601  -0.217470
+    12  C    0.033050  -0.037979  -0.008110  -0.003171   0.080445  -0.055965
+    13  C    0.003387   0.020447  -0.002920   0.002697   0.035660   0.021247
+    14  C   -0.008352  -0.010112  -0.000261  -0.000405  -0.014756  -0.003416
+    15  C   -0.002197   0.000974   0.000920  -0.000908  -0.009945   0.008360
+    16  C   -0.086586  -0.065610  -0.002453  -0.006526  -0.071911   0.007393
+    17  C   -0.082026  -0.655711   0.102499  -0.610774   0.209397  -0.624283
+    18  C   -0.006590  -0.242758   0.070850  -0.356426   0.047071  -0.594166
+    19  N   -0.032814  -0.054050   0.010108  -0.074287  -0.034081  -0.213677
+    20  C   -0.164288  -0.007773   0.005062  -0.081429   0.067353   0.006344
+    21  N   -0.006361   0.000289   0.000569  -0.005105   0.003954   0.011734
+    22  C   -0.025034   0.002031   0.000567   0.004354   0.008595   0.051574
+    23  C    0.021833  -0.001299  -0.000649  -0.002613  -0.006508  -0.037881
+    24  C   -0.080940   0.000614   0.001923  -0.004334   0.016869   0.055813
+    25  C    0.190683  -0.007532  -0.009712   0.008457  -0.061730  -0.146202
+    26  Cl  -0.054185  -0.009920  -0.000909  -0.001643  -0.023326   0.020165
+    27  H   -0.000193  -0.073536   0.008617  -0.012698   0.040503  -0.017035
+    28  H    0.000003   0.007134  -0.002306   0.005845  -0.005889   0.002987
+    29  H    0.000014  -0.018176   0.010173  -0.044327   0.015550  -0.024836
+    30  H   -0.000138   0.005347  -0.001408   0.000564   0.004183   0.002448
+    31  H    0.000036  -0.000125   0.000022  -0.000006  -0.000540  -0.000080
+    32  H    0.000002   0.000001  -0.000000   0.000000   0.000012  -0.000001
+    33  H   -0.000012   0.000001  -0.000000   0.000000   0.000007  -0.000002
+    34  H    0.000290  -0.000088   0.000009  -0.000009  -0.001005  -0.000097
+    35  H   -0.000086   0.000660  -0.000653   0.003843  -0.000543   0.003377
+    36  H    0.000067  -0.000008   0.000010  -0.000130  -0.000001  -0.000190
+    37  H   -0.000006   0.000000  -0.000000   0.000001   0.000000   0.000002
+    38  H    0.000059   0.000000  -0.000000   0.000002  -0.000001  -0.000013
+    39  H    0.001605  -0.000044   0.000006  -0.000043  -0.000322  -0.000090
+               7          8          9         10         11         12
+     1  Pt   0.069230  -0.076270  -0.043697  -0.001836  -0.065910   0.033050
+     2  C   -0.854396  -0.817379  -0.798675   0.004405  -0.054686  -0.037979
+     3  C    0.015497   0.150688   0.185985  -0.002910   0.018934  -0.008110
+     4  C   -0.343109  -0.512166  -0.260736   0.001316  -0.027730  -0.003171
+     5  C    0.343413   0.419890  -0.436688   0.000382  -0.134601   0.080445
+     6  C   -0.303339  -0.625662  -0.813389   0.013067  -0.217470  -0.055965
+     7  C    0.846539   0.134102   0.061315   0.000361  -0.012669   0.001851
+     8  C    0.134102   1.206801  -0.605062  -0.027513  -0.076568   0.032844
+     9  C    0.061315  -0.605062   2.163904   0.001294   0.415303  -0.018799
+    10  N    0.000361  -0.027513   0.001294   0.014636   0.005753  -0.006644
+    11  N   -0.012669  -0.076568   0.415303   0.005753   0.355090  -0.029867
+    12  C    0.001851   0.032844  -0.018799  -0.006644  -0.029867  -0.123956
+    13  C   -0.001673   0.083907  -0.162476  -0.005476  -0.018685   0.013848
+    14  C    0.001265  -0.020103   0.054348   0.002788  -0.005323   0.027175
+    15  C    0.000415  -0.022630   0.003271  -0.000482   0.015489   0.018510
+    16  C    0.026165   0.111927   0.049997   0.004328  -0.085556   0.109478
+    17  C    0.322620   0.423061   0.152292  -0.001009   0.022727  -0.021870
+    18  C   -0.235168   0.124857   0.023561  -0.000089   0.002992  -0.005338
+    19  N   -0.040150   0.049942   0.007661  -0.000165   0.004148  -0.000336
+    20  C   -0.136173   0.027746   0.011725   0.000054   0.004441   0.005836
+    21  N   -0.017205   0.001970   0.000246   0.000001  -0.000060  -0.000028
+    22  C    0.013681   0.001446   0.000336   0.000001  -0.000197   0.000075
+    23  C    0.006254  -0.002576  -0.000394   0.000001   0.000191   0.000050
+    24  C   -0.051192   0.009001   0.001635  -0.000004  -0.000191   0.000520
+    25  C    0.112426  -0.028451  -0.008792  -0.000001   0.001352  -0.001743
+    26  Cl   0.008997   0.000366  -0.004184   0.000383  -0.012719  -0.024276
+    27  H    0.014725   0.008682   0.022418  -0.000277   0.000624   0.000615
+    28  H   -0.004332  -0.000982  -0.000525   0.000001  -0.000001  -0.000006
+    29  H    0.018955   0.003474   0.000470  -0.000001   0.000023   0.000029
+    30  H   -0.000532   0.011018  -0.022110   0.001166  -0.002036   0.000004
+    31  H    0.000008  -0.003447   0.004681   0.000113   0.000358   0.000317
+    32  H   -0.000000   0.000088  -0.000175  -0.000039  -0.000005  -0.000217
+    33  H   -0.000000   0.000050  -0.000002  -0.000024  -0.000002   0.000834
+    34  H   -0.000004  -0.000889   0.002152  -0.000038   0.000787   0.001186
+    35  H    0.004414  -0.000187  -0.000009   0.000000  -0.000000  -0.000001
+    36  H   -0.000619   0.000003   0.000000  -0.000000   0.000000  -0.000000
+    37  H    0.000017  -0.000000   0.000000   0.000000  -0.000000   0.000000
+    38  H    0.000025  -0.000001  -0.000000   0.000000   0.000000   0.000000
+    39  H   -0.000120   0.000039  -0.000006   0.000000   0.000030  -0.000051
+              13         14         15         16         17         18
+     1  Pt   0.003387  -0.008352  -0.002197  -0.086586  -0.082026  -0.006590
+     2  C    0.020447  -0.010112   0.000974  -0.065610  -0.655711  -0.242758
+     3  C   -0.002920  -0.000261   0.000920  -0.002453   0.102499   0.070850
+     4  C    0.002697  -0.000405  -0.000908  -0.006526  -0.610774  -0.356426
+     5  C    0.035660  -0.014756  -0.009945  -0.071911   0.209397   0.047071
+     6  C    0.021247  -0.003416   0.008360   0.007393  -0.624283  -0.594166
+     7  C   -0.001673   0.001265   0.000415   0.026165   0.322620  -0.235168
+     8  C    0.083907  -0.020103  -0.022630   0.111927   0.423061   0.124857
+     9  C   -0.162476   0.054348   0.003271   0.049997   0.152292   0.023561
+    10  N   -0.005476   0.002788  -0.000482   0.004328  -0.001009  -0.000089
+    11  N   -0.018685  -0.005323   0.015489  -0.085556   0.022727   0.002992
+    12  C    0.013848   0.027175   0.018510   0.109478  -0.021870  -0.005338
+    13  C   -0.014341   0.000316  -0.020275   0.047045  -0.001940  -0.000172
+    14  C    0.000316  -0.009669   0.029179  -0.048254   0.000510   0.000059
+    15  C   -0.020275   0.029179  -0.227324   0.188851   0.002402   0.000269
+    16  C    0.047045  -0.048254   0.188851  -0.239738   0.007070   0.002216
+    17  C   -0.001940   0.000510   0.002402   0.007070   0.960462  -0.227023
+    18  C   -0.000172   0.000059   0.000269   0.002216  -0.227023   1.078280
+    19  N   -0.000249   0.000187   0.000406   0.009376  -0.022134   0.208110
+    20  C   -0.000085  -0.000069   0.000416  -0.003663   0.096362   0.078755
+    21  N   -0.000001  -0.000001   0.000011   0.000021  -0.014482   0.008259
+    22  C    0.000001  -0.000002   0.000001  -0.000255   0.219606  -0.128272
+    23  C    0.000001   0.000001  -0.000008   0.000163  -0.127848   0.049322
+    24  C   -0.000002  -0.000011   0.000019  -0.001448   0.066788   0.006652
+    25  C    0.000002   0.000106  -0.000083   0.006399  -0.246821   0.087863
+    26  Cl  -0.001395   0.004115   0.009375   0.035732   0.003784  -0.000276
+    27  H   -0.000352   0.000036  -0.000017   0.000278   0.004308   0.000498
+    28  H    0.000001  -0.000000  -0.000000  -0.000002  -0.001206  -0.000411
+    29  H   -0.000001   0.000000   0.000000   0.000006   0.014432   0.020298
+    30  H    0.001579   0.000094   0.000037   0.000137  -0.000191  -0.000009
+    31  H   -0.000665  -0.000198  -0.000272  -0.000213   0.000002   0.000000
+    32  H   -0.000172   0.000283  -0.000279   0.000524  -0.000000  -0.000000
+    33  H    0.000099  -0.000510   0.000446  -0.000837  -0.000000  -0.000000
+    34  H   -0.000028   0.000339   0.002589  -0.004555   0.000063   0.000006
+    35  H    0.000000  -0.000000  -0.000000  -0.000000   0.008348  -0.015544
+    36  H   -0.000000   0.000000   0.000000   0.000000  -0.003969   0.002036
+    37  H    0.000000  -0.000000   0.000000  -0.000000   0.000188  -0.000003
+    38  H    0.000000  -0.000000  -0.000000   0.000000   0.000090  -0.000040
+    39  H   -0.000000   0.000000   0.000000   0.000042  -0.003900   0.000502
+              19         20         21         22         23         24
+     1  Pt  -0.032814  -0.164288  -0.006361  -0.025034   0.021833  -0.080940
+     2  C   -0.054050  -0.007773   0.000289   0.002031  -0.001299   0.000614
+     3  C    0.010108   0.005062   0.000569   0.000567  -0.000649   0.001923
+     4  C   -0.074287  -0.081429  -0.005105   0.004354  -0.002613  -0.004334
+     5  C   -0.034081   0.067353   0.003954   0.008595  -0.006508   0.016869
+     6  C   -0.213677   0.006344   0.011734   0.051574  -0.037881   0.055813
+     7  C   -0.040150  -0.136173  -0.017205   0.013681   0.006254  -0.051192
+     8  C    0.049942   0.027746   0.001970   0.001446  -0.002576   0.009001
+     9  C    0.007661   0.011725   0.000246   0.000336  -0.000394   0.001635
+    10  N   -0.000165   0.000054   0.000001   0.000001   0.000001  -0.000004
+    11  N    0.004148   0.004441  -0.000060  -0.000197   0.000191  -0.000191
+    12  C   -0.000336   0.005836  -0.000028   0.000075   0.000050   0.000520
+    13  C   -0.000249  -0.000085  -0.000001   0.000001   0.000001  -0.000002
+    14  C    0.000187  -0.000069  -0.000001  -0.000002   0.000001  -0.000011
+    15  C    0.000406   0.000416   0.000011   0.000001  -0.000008   0.000019
+    16  C    0.009376  -0.003663   0.000021  -0.000255   0.000163  -0.001448
+    17  C   -0.022134   0.096362  -0.014482   0.219606  -0.127848   0.066788
+    18  C    0.208110   0.078755   0.008259  -0.128272   0.049322   0.006652
+    19  N    0.281588  -0.202511  -0.003381  -0.068206   0.047189  -0.085490
+    20  C   -0.202511   0.707678   0.026827   0.114661  -0.111741   0.302363
+    21  N   -0.003381   0.026827   0.005969   0.002038  -0.005858   0.017511
+    22  C   -0.068206   0.114661   0.002038   0.423227  -0.297432   0.234240
+    23  C    0.047189  -0.111741  -0.005858  -0.297432   0.245734  -0.175710
+    24  C   -0.085490   0.302363   0.017511   0.234240  -0.175710   0.431284
+    25  C    0.290707  -0.870308  -0.028380  -0.559129   0.400657  -0.777404
+    26  Cl   0.006713  -0.019140   0.000052   0.000134   0.000331  -0.001899
+    27  H    0.000014   0.000027  -0.000000  -0.000000   0.000000  -0.000000
+    28  H    0.000006   0.000002  -0.000000  -0.000000  -0.000000  -0.000000
+    29  H    0.000263   0.001018   0.000025  -0.000019   0.000081   0.000001
+    30  H    0.000001  -0.000004   0.000000  -0.000000   0.000000  -0.000000
+    31  H   -0.000000   0.000000  -0.000000   0.000000  -0.000000  -0.000000
+    32  H   -0.000000  -0.000000   0.000000   0.000000  -0.000000   0.000000
+    33  H    0.000000  -0.000000  -0.000000  -0.000000   0.000000   0.000000
+    34  H   -0.000011   0.000028  -0.000000  -0.000000  -0.000000  -0.000001
+    35  H   -0.000979  -0.002690   0.000300   0.001887  -0.001147   0.000197
+    36  H    0.000251   0.001145   0.000184  -0.006686   0.005208  -0.001068
+    37  H   -0.000002   0.000158  -0.000042   0.003509  -0.000690   0.000953
+    38  H    0.000102  -0.000595  -0.000100   0.000029   0.001505   0.002045
+    39  H    0.000267  -0.002603  -0.000260  -0.003515   0.000387  -0.030319
+              25         26         27         28         29         30
+     1  Pt   0.190683  -0.054185  -0.000193   0.000003   0.000014  -0.000138
+     2  C   -0.007532  -0.009920  -0.073536   0.007134  -0.018176   0.005347
+     3  C   -0.009712  -0.000909   0.008617  -0.002306   0.010173  -0.001408
+     4  C    0.008457  -0.001643  -0.012698   0.005845  -0.044327   0.000564
+     5  C   -0.061730  -0.023326   0.040503  -0.005889   0.015550   0.004183
+     6  C   -0.146202   0.020165  -0.017035   0.002987  -0.024836   0.002448
+     7  C    0.112426   0.008997   0.014725  -0.004332   0.018955  -0.000532
+     8  C   -0.028451   0.000366   0.008682  -0.000982   0.003474   0.011018
+     9  C   -0.008792  -0.004184   0.022418  -0.000525   0.000470  -0.022110
+    10  N   -0.000001   0.000383  -0.000277   0.000001  -0.000001   0.001166
+    11  N    0.001352  -0.012719   0.000624  -0.000001   0.000023  -0.002036
+    12  C   -0.001743  -0.024276   0.000615  -0.000006   0.000029   0.000004
+    13  C    0.000002  -0.001395  -0.000352   0.000001  -0.000001   0.001579
+    14  C    0.000106   0.004115   0.000036  -0.000000   0.000000   0.000094
+    15  C   -0.000083   0.009375  -0.000017  -0.000000   0.000000   0.000037
+    16  C    0.006399   0.035732   0.000278  -0.000002   0.000006   0.000137
+    17  C   -0.246821   0.003784   0.004308  -0.001206   0.014432  -0.000191
+    18  C    0.087863  -0.000276   0.000498  -0.000411   0.020298  -0.000009
+    19  N    0.290707   0.006713   0.000014   0.000006   0.000263   0.000001
+    20  C   -0.870308  -0.019140   0.000027   0.000002   0.001018  -0.000004
+    21  N   -0.028380   0.000052  -0.000000  -0.000000   0.000025   0.000000
+    22  C   -0.559129   0.000134  -0.000000  -0.000000  -0.000019  -0.000000
+    23  C    0.400657   0.000331   0.000000  -0.000000   0.000081   0.000000
+    24  C   -0.777404  -0.001899  -0.000000  -0.000000   0.000001  -0.000000
+    25  C    1.759376   0.012229   0.000005  -0.000001   0.000163   0.000001
+    26  Cl   0.012229   0.166899   0.000006  -0.000000   0.000001   0.000009
+    27  H    0.000005   0.000006   0.006927  -0.000112   0.000018  -0.000176
+    28  H   -0.000001  -0.000000  -0.000112   0.001211  -0.000108   0.000000
+    29  H    0.000163   0.000001   0.000018  -0.000108   0.006804  -0.000000
+    30  H    0.000001   0.000009  -0.000176   0.000000  -0.000000   0.001089
+    31  H   -0.000000  -0.000001   0.000000  -0.000000   0.000000  -0.000045
+    32  H    0.000000  -0.000000  -0.000000   0.000000  -0.000000   0.000000
+    33  H    0.000000  -0.000000   0.000000  -0.000000   0.000000  -0.000000
+    34  H   -0.000014  -0.000869   0.000000  -0.000000   0.000000  -0.000000
+    35  H   -0.001119  -0.000000  -0.000000   0.000000  -0.000148   0.000000
+    36  H    0.003703  -0.000000   0.000000  -0.000000   0.000000  -0.000000
+    37  H   -0.004058   0.000000  -0.000000  -0.000000  -0.000000   0.000000
+    38  H   -0.003053  -0.000001   0.000000  -0.000000   0.000000   0.000000
+    39  H    0.039554  -0.000047   0.000000   0.000000   0.000000   0.000000
+              31         32         33         34         35         36
+     1  Pt   0.000036   0.000002  -0.000012   0.000290  -0.000086   0.000067
+     2  C   -0.000125   0.000001   0.000001  -0.000088   0.000660  -0.000008
+     3  C    0.000022  -0.000000  -0.000000   0.000009  -0.000653   0.000010
+     4  C   -0.000006   0.000000   0.000000  -0.000009   0.003843  -0.000130
+     5  C   -0.000540   0.000012   0.000007  -0.001005  -0.000543  -0.000001
+     6  C   -0.000080  -0.000001  -0.000002  -0.000097   0.003377  -0.000190
+     7  C    0.000008  -0.000000  -0.000000  -0.000004   0.004414  -0.000619
+     8  C   -0.003447   0.000088   0.000050  -0.000889  -0.000187   0.000003
+     9  C    0.004681  -0.000175  -0.000002   0.002152  -0.000009   0.000000
+    10  N    0.000113  -0.000039  -0.000024  -0.000038   0.000000  -0.000000
+    11  N    0.000358  -0.000005  -0.000002   0.000787  -0.000000   0.000000
+    12  C    0.000317  -0.000217   0.000834   0.001186  -0.000001  -0.000000
+    13  C   -0.000665  -0.000172   0.000099  -0.000028   0.000000  -0.000000
+    14  C   -0.000198   0.000283  -0.000510   0.000339  -0.000000   0.000000
+    15  C   -0.000272  -0.000279   0.000446   0.002589  -0.000000   0.000000
+    16  C   -0.000213   0.000524  -0.000837  -0.004555  -0.000000   0.000000
+    17  C    0.000002  -0.000000  -0.000000   0.000063   0.008348  -0.003969
+    18  C    0.000000  -0.000000  -0.000000   0.000006  -0.015544   0.002036
+    19  N   -0.000000  -0.000000   0.000000  -0.000011  -0.000979   0.000251
+    20  C    0.000000  -0.000000  -0.000000   0.000028  -0.002690   0.001145
+    21  N   -0.000000   0.000000  -0.000000  -0.000000   0.000300   0.000184
+    22  C    0.000000   0.000000  -0.000000  -0.000000   0.001887  -0.006686
+    23  C   -0.000000  -0.000000   0.000000  -0.000000  -0.001147   0.005208
+    24  C   -0.000000   0.000000   0.000000  -0.000001   0.000197  -0.001068
+    25  C   -0.000000   0.000000   0.000000  -0.000014  -0.001119   0.003703
+    26  Cl  -0.000001  -0.000000  -0.000000  -0.000869  -0.000000  -0.000000
+    27  H    0.000000  -0.000000   0.000000   0.000000  -0.000000   0.000000
+    28  H   -0.000000   0.000000  -0.000000  -0.000000   0.000000  -0.000000
+    29  H    0.000000  -0.000000   0.000000   0.000000  -0.000148   0.000000
+    30  H   -0.000045   0.000000  -0.000000  -0.000000   0.000000  -0.000000
+    31  H    0.000615  -0.000007  -0.000000   0.000000  -0.000000   0.000000
+    32  H   -0.000007   0.000055  -0.000000  -0.000000   0.000000   0.000000
+    33  H   -0.000000  -0.000000   0.000150  -0.000005  -0.000000   0.000000
+    34  H    0.000000  -0.000000  -0.000005  -0.000258  -0.000000   0.000000
+    35  H   -0.000000   0.000000  -0.000000  -0.000000   0.000996  -0.000032
+    36  H    0.000000   0.000000   0.000000   0.000000  -0.000032   0.000442
+    37  H    0.000000   0.000000   0.000000  -0.000000   0.000000  -0.000007
+    38  H   -0.000000  -0.000000   0.000000  -0.000000   0.000000   0.000000
+    39  H    0.000000  -0.000000  -0.000000   0.000000  -0.000000  -0.000000
+              37         38         39
+     1  Pt  -0.000006   0.000059   0.001605
+     2  C    0.000000   0.000000  -0.000044
+     3  C   -0.000000  -0.000000   0.000006
+     4  C    0.000001   0.000002  -0.000043
+     5  C    0.000000  -0.000001  -0.000322
+     6  C    0.000002  -0.000013  -0.000090
+     7  C    0.000017   0.000025  -0.000120
+     8  C   -0.000000  -0.000001   0.000039
+     9  C    0.000000  -0.000000  -0.000006
+    10  N    0.000000   0.000000   0.000000
+    11  N   -0.000000   0.000000   0.000030
+    12  C    0.000000   0.000000  -0.000051
+    13  C    0.000000   0.000000  -0.000000
+    14  C   -0.000000  -0.000000   0.000000
+    15  C    0.000000  -0.000000   0.000000
+    16  C   -0.000000   0.000000   0.000042
+    17  C    0.000188   0.000090  -0.003900
+    18  C   -0.000003  -0.000040   0.000502
+    19  N   -0.000002   0.000102   0.000267
+    20  C    0.000158  -0.000595  -0.002603
+    21  N   -0.000042  -0.000100  -0.000260
+    22  C    0.003509   0.000029  -0.003515
+    23  C   -0.000690   0.001505   0.000387
+    24  C    0.000953   0.002045  -0.030319
+    25  C   -0.004058  -0.003053   0.039554
+    26  Cl   0.000000  -0.000001  -0.000047
+    27  H   -0.000000   0.000000   0.000000
+    28  H   -0.000000  -0.000000   0.000000
+    29  H   -0.000000   0.000000   0.000000
+    30  H    0.000000   0.000000   0.000000
+    31  H    0.000000  -0.000000   0.000000
+    32  H    0.000000  -0.000000  -0.000000
+    33  H    0.000000   0.000000  -0.000000
+    34  H   -0.000000  -0.000000   0.000000
+    35  H    0.000000   0.000000  -0.000000
+    36  H   -0.000007   0.000000  -0.000000
+    37  H    0.000095  -0.000005   0.000001
+    38  H   -0.000005  -0.000108   0.000081
+    39  H    0.000001   0.000081  -0.002720
+ Mulliken charges and spin densities:
+               1          2
+     1  Pt   0.105920   1.233655
+     2  C   -0.316269   0.038286
+     3  C   -0.246053  -0.022174
+     4  C   -0.520850   0.033168
+     5  C   -0.286023  -0.003131
+     6  C    0.035090   0.535488
+     7  C   -0.237541   0.001594
+     8  C    0.459264  -0.017983
+     9  C   -0.113187  -0.013123
+    10  N    0.028273   0.003544
+    11  N   -0.333551   0.103964
+    12  C    0.055249  -0.011688
+    13  C   -0.105764  -0.000672
+    14  C    0.024002  -0.000639
+    15  C   -0.565707  -0.002481
+    16  C    0.439332  -0.010462
+    17  C    0.353030  -0.028173
+    18  C   -0.215672   0.000172
+    19  N   -0.389742   0.084518
+    20  C    0.177543  -0.145070
+    21  N    0.031263  -0.001304
+    22  C   -0.104749  -0.006754
+    23  C   -0.011621   0.006554
+    24  C   -0.328574  -0.061586
+    25  C    0.099138   0.159147
+    26  Cl  -0.361786   0.114502
+    27  H    0.151988   0.003907
+    28  H    0.163917   0.001309
+    29  H    0.158309   0.004181
+    30  H    0.195324   0.001028
+    31  H    0.189543   0.000555
+    32  H    0.185750   0.000068
+    33  H    0.179883   0.000192
+    34  H    0.162046  -0.000424
+    35  H    0.203770   0.000885
+    36  H    0.194051   0.000341
+    37  H    0.188036   0.000112
+    38  H    0.185684   0.000020
+    39  H    0.170684  -0.001526
+ Sum of Mulliken charges =  -0.00000   2.00000
+ Mulliken charges and spin densities with hydrogens summed into heavy atoms:
+               1          2
+     1  Pt   0.105920   1.233655
+     2  C   -0.164281   0.042193
+     3  C   -0.082137  -0.020865
+     4  C   -0.362541   0.037349
+     5  C   -0.286023  -0.003131
+     6  C    0.035090   0.535488
+     7  C   -0.237541   0.001594
+     8  C    0.459264  -0.017983
+     9  C    0.082137  -0.012095
+    10  N    0.028273   0.003544
+    11  N   -0.333551   0.103964
+    12  C    0.055249  -0.011688
+    13  C    0.083779  -0.000117
+    14  C    0.209752  -0.000571
+    15  C   -0.385825  -0.002288
+    16  C    0.601378  -0.010886
+    17  C    0.353030  -0.028173
+    18  C   -0.011902   0.001057
+    19  N   -0.389742   0.084518
+    20  C    0.177543  -0.145070
+    21  N    0.031263  -0.001304
+    22  C    0.089302  -0.006413
+    23  C    0.176415   0.006666
+    24  C   -0.142890  -0.061565
+    25  C    0.269822   0.157621
+    26  Cl  -0.361786   0.114502
+ Electronic spatial extent (au):  <R**2>=          12051.4075
+ Charge=             -0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              4.5077    Y=              2.8438    Z=              4.5084  Tot=              6.9808
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=            -86.1462   YY=           -183.9789   ZZ=           -150.8412
+   XY=             10.9177   XZ=            -28.6332   YZ=             -6.0741
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=             54.1759   YY=            -43.6568   ZZ=            -10.5191
+   XY=             10.9177   XZ=            -28.6332   YZ=             -6.0741
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=             29.1944  YYY=           -161.0630  ZZZ=            -74.9701  XYY=              0.6824
+  XXY=             -7.6146  XXZ=            -22.9922  XZZ=             14.3216  YZZ=            -23.4860
+  YYZ=            -54.5187  XYZ=              3.7745
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=          -7916.2802 YYYY=           -643.8768 ZZZZ=          -4254.5673 XXXY=           -271.4997
+ XXXZ=            331.4439 YYYX=           -857.7546 YYYZ=            -41.5591 ZZZX=            559.9679
+ ZZZY=            -66.7592 XXYY=          -2101.9895 XXZZ=          -2112.6304 YYZZ=           -984.8605
+ XXYZ=            -92.7955 YYXZ=            335.3785 ZZXY=           -184.9615
+ N-N= 2.451601685817D+03 E-N=-8.539376971576D+03  KE= 1.478558753697D+03
+                          Isotropic Fermi Contact Couplings
+        Atom                 a.u.       MegaHertz       Gauss      10(-4) cm-1
+     1  Pt(195             0.00000       0.00195       0.00070       0.00065
+     2  C(13)              0.01757       9.87523       3.52373       3.29402
+     3  C(13)             -0.00419      -2.35700      -0.84104      -0.78621
+     4  C(13)              0.01562       8.78054       3.13311       2.92887
+     5  C(13)             -0.00808      -4.53982      -1.61992      -1.51432
+     6  C(13)              0.27804     156.28246      55.76547      52.13022
+     7  C(13)             -0.00995      -5.59163      -1.99523      -1.86517
+     8  C(13)              0.00409       2.30047       0.82087       0.76736
+     9  C(13)              0.00192       1.07642       0.38409       0.35906
+    10  N(14)              0.01382       2.23268       0.79668       0.74474
+    11  N(14)              0.20733      33.49456      11.95169      11.17258
+    12  C(13)              0.00798       4.48287       1.59960       1.49532
+    13  C(13)              0.00083       0.46412       0.16561       0.15481
+    14  C(13)             -0.00007      -0.03939      -0.01406      -0.01314
+    15  C(13)             -0.00060      -0.33550      -0.11972      -0.11191
+    16  C(13)              0.00116       0.65483       0.23366       0.21843
+    17  C(13)             -0.00017      -0.09441      -0.03369      -0.03149
+    18  C(13)             -0.00112      -0.63093      -0.22513      -0.21046
+    19  N(14)              0.13022      21.03677       7.50644       7.01711
+    20  C(13)              0.00689       3.87420       1.38241       1.29230
+    21  N(14)              0.01121       1.81176       0.64648       0.60434
+    22  C(13)              0.00096       0.54141       0.19319       0.18059
+    23  C(13)              0.00009       0.05054       0.01803       0.01686
+    24  C(13)              0.00024       0.13658       0.04873       0.04556
+    25  C(13)              0.00454       2.55237       0.91075       0.85138
+    26  Cl(35)             0.03258       7.14180       2.54837       2.38225
+    27  H(1)               0.00171       3.81547       1.36145       1.27270
+    28  H(1)               0.00065       1.45518       0.51924       0.48540
+    29  H(1)               0.00181       4.03439       1.43957       1.34573
+    30  H(1)               0.00063       1.40575       0.50161       0.46891
+    31  H(1)               0.00036       0.79856       0.28495       0.26637
+    32  H(1)               0.00004       0.08758       0.03125       0.02921
+    33  H(1)               0.00009       0.19962       0.07123       0.06659
+    34  H(1)               0.00008       0.17690       0.06312       0.05901
+    35  H(1)               0.00050       1.11400       0.39750       0.37159
+    36  H(1)               0.00020       0.45561       0.16257       0.15198
+    37  H(1)               0.00005       0.11975       0.04273       0.03994
+    38  H(1)               0.00006       0.12771       0.04557       0.04260
+    39  H(1)               0.00024       0.54096       0.19303       0.18044
+ --------------------------------------------------------
+       Center         ----  Spin Dipole Couplings  ----
+                      3XX-RR        3YY-RR        3ZZ-RR
+ --------------------------------------------------------
+     1   Atom        0.123949     -0.298137      0.174188
+     2   Atom       -0.021295     -0.000477      0.021772
+     3   Atom        0.012651     -0.034857      0.022206
+     4   Atom       -0.014319      0.000474      0.013844
+     5   Atom        0.024319     -0.066555      0.042236
+     6   Atom       -0.255219     -0.183332      0.438551
+     7   Atom        0.051143     -0.058398      0.007255
+     8   Atom        0.009704     -0.020349      0.010645
+     9   Atom        0.008711     -0.016692      0.007981
+    10   Atom        0.007585     -0.012553      0.004968
+    11   Atom        0.048045     -0.112007      0.063962
+    12   Atom        0.025020     -0.020585     -0.004435
+    13   Atom        0.005019     -0.004223     -0.000795
+    14   Atom        0.002806     -0.002421     -0.000386
+    15   Atom        0.005397     -0.006125      0.000728
+    16   Atom        0.006686     -0.003470     -0.003217
+    17   Atom        0.002967     -0.014376      0.011409
+    18   Atom        0.010912     -0.013090      0.002177
+    19   Atom        0.151259     -0.074277     -0.076982
+    20   Atom        0.012484     -0.014009      0.001525
+    21   Atom        0.015427     -0.009735     -0.005692
+    22   Atom        0.005116     -0.003634     -0.001482
+    23   Atom        0.002726     -0.002603     -0.000123
+    24   Atom        0.003632     -0.004763      0.001130
+    25   Atom        0.007124     -0.006258     -0.000865
+    26   Atom       -0.305810     -0.227755      0.533565
+    27   Atom       -0.001177     -0.004012      0.005188
+    28   Atom        0.000531     -0.002137      0.001606
+    29   Atom        0.003273     -0.003437      0.000164
+    30   Atom        0.001238     -0.002696      0.001458
+    31   Atom        0.001345     -0.001219     -0.000127
+    32   Atom        0.001335     -0.000761     -0.000574
+    33   Atom        0.002433     -0.001254     -0.001178
+    34   Atom        0.008300     -0.005476     -0.002823
+    35   Atom        0.003318     -0.002250     -0.001069
+    36   Atom        0.002076     -0.001160     -0.000915
+    37   Atom        0.001134     -0.000823     -0.000311
+    38   Atom        0.001037     -0.001470      0.000433
+    39   Atom        0.003474     -0.008088      0.004614
+ --------------------------------------------------------
+                        XY            XZ            YZ
+ --------------------------------------------------------
+     1   Atom        0.164096      0.011064      0.097907
+     2   Atom       -0.002584      0.004666      0.001915
+     3   Atom        0.008174      0.001704      0.004508
+     4   Atom       -0.001851      0.014146      0.003678
+     5   Atom        0.002302     -0.030886      0.009064
+     6   Atom        0.001234      0.182096      0.073293
+     7   Atom        0.031476      0.023055      0.009672
+     8   Atom        0.000136      0.001816     -0.001967
+     9   Atom        0.003916     -0.007195     -0.001965
+    10   Atom        0.003624     -0.012575     -0.002484
+    11   Atom        0.010485     -0.187090     -0.012010
+    12   Atom        0.006407      0.002530      0.001088
+    13   Atom        0.002352     -0.002640     -0.000634
+    14   Atom        0.000558     -0.000598      0.000010
+    15   Atom        0.001437     -0.000117      0.000218
+    16   Atom        0.000069      0.000909      0.000446
+    17   Atom        0.005330      0.001391     -0.005318
+    18   Atom        0.002429      0.002435      0.000206
+    19   Atom        0.039374      0.045347      0.008557
+    20   Atom        0.005900     -0.010244     -0.000804
+    21   Atom        0.001176      0.000753      0.000477
+    22   Atom        0.000476     -0.001934      0.000064
+    23   Atom        0.000895     -0.001384     -0.000156
+    24   Atom        0.001581     -0.003102     -0.000324
+    25   Atom        0.003105     -0.005846     -0.001680
+    26   Atom        0.029535      0.019687      0.132068
+    27   Atom        0.000035     -0.004153      0.000134
+    28   Atom        0.000504      0.000294      0.000456
+    29   Atom        0.001639      0.004732      0.001141
+    30   Atom        0.000445     -0.002686     -0.000185
+    31   Atom        0.000281     -0.001316     -0.000069
+    32   Atom        0.000197     -0.000328     -0.000015
+    33   Atom        0.000248      0.000142      0.000020
+    34   Atom       -0.000486      0.002739      0.000522
+    35   Atom        0.000884      0.001061      0.000264
+    36   Atom        0.000512     -0.000158      0.000012
+    37   Atom        0.000316     -0.000849     -0.000123
+    38   Atom        0.000479     -0.002183     -0.000412
+    39   Atom        0.003837     -0.010090     -0.003322
+ --------------------------------------------------------
+
+
+ ---------------------------------------------------------------------------------
+              Anisotropic Spin Dipole Couplings in Principal Axis System
+ ---------------------------------------------------------------------------------
+
+       Atom             a.u.   MegaHertz   Gauss  10(-4) cm-1        Axes
+
+              Baa    -0.3691   -42.978   -15.336   -14.336 -0.3083  0.9373 -0.1626
+     1 Pt(195 Bbb     0.1427    16.612     5.927     5.541  0.7401  0.1289 -0.6601
+              Bcc     0.2264    26.367     9.408     8.795  0.5977  0.3239  0.7334
+ 
+              Baa    -0.0222    -2.972    -1.061    -0.991  0.9857  0.1273 -0.1103
+     2 C(13)  Bbb    -0.0002    -0.032    -0.011    -0.011 -0.1342  0.9893 -0.0576
+              Bcc     0.0224     3.004     1.072     1.002  0.1018  0.0716  0.9922
+ 
+              Baa    -0.0365    -4.901    -1.749    -1.635 -0.1612  0.9844 -0.0709
+     3 C(13)  Bbb     0.0134     1.795     0.641     0.599  0.9569  0.1383 -0.2553
+              Bcc     0.0231     3.105     1.108     1.036  0.2415  0.1090  0.9643
+ 
+              Baa    -0.0207    -2.773    -0.989    -0.925  0.9096  0.1473 -0.3886
+     4 C(13)  Bbb     0.0006     0.076     0.027     0.025 -0.1886  0.9795 -0.0703
+              Bcc     0.0201     2.697     0.962     0.899  0.3703  0.1373  0.9187
+ 
+              Baa    -0.0676    -9.069    -3.236    -3.025 -0.0579  0.9935 -0.0983
+     5 C(13)  Bbb     0.0019     0.253     0.090     0.085  0.8009  0.1050  0.5895
+              Bcc     0.0657     8.816     3.146     2.941 -0.5960  0.0446  0.8018
+ 
+              Baa    -0.3025   -40.590   -14.484   -13.539  0.9577  0.1436 -0.2495
+     6 C(13)  Bbb    -0.1885   -25.300    -9.028    -8.439 -0.1650  0.9840 -0.0671
+              Bcc     0.4910    65.890    23.511    21.978  0.2359  0.1054  0.9660
+ 
+              Baa    -0.0670    -8.986    -3.206    -2.997 -0.2483  0.9675 -0.0489
+     7 C(13)  Bbb    -0.0025    -0.330    -0.118    -0.110 -0.3706 -0.0482  0.9275
+              Bcc     0.0694     9.316     3.324     3.108  0.8950  0.2484  0.3705
+ 
+              Baa    -0.0205    -2.748    -0.980    -0.916 -0.0083  0.9979  0.0636
+     8 C(13)  Bbb     0.0084     1.121     0.400     0.374  0.8008  0.0447 -0.5973
+              Bcc     0.0121     1.626     0.580     0.542  0.5989 -0.0459  0.7995
+ 
+              Baa    -0.0173    -2.323    -0.829    -0.775 -0.1385  0.9896  0.0375
+     9 C(13)  Bbb     0.0012     0.165     0.059     0.055  0.6732  0.0664  0.7365
+              Bcc     0.0161     2.159     0.770     0.720  0.7263  0.1273 -0.6754
+ 
+              Baa    -0.0132    -0.509    -0.182    -0.170 -0.1558  0.9874  0.0272
+    10 N(14)  Bbb    -0.0063    -0.244    -0.087    -0.081  0.6565  0.0829  0.7497
+              Bcc     0.0195     0.753     0.269     0.251  0.7381  0.1347 -0.6612
+ 
+              Baa    -0.1313    -5.063    -1.807    -1.689  0.7202  0.0398  0.6926
+    11 N(14)  Bbb    -0.1127    -4.346    -1.551    -1.450 -0.0596  0.9982  0.0047
+              Bcc     0.2440     9.410     3.358     3.139 -0.6912 -0.0447  0.7213
+ 
+              Baa    -0.0215    -2.885    -1.029    -0.962 -0.1340  0.9900 -0.0432
+    12 C(13)  Bbb    -0.0046    -0.622    -0.222    -0.207 -0.0916  0.0311  0.9953
+              Bcc     0.0261     3.507     1.251     1.170  0.9867  0.1373  0.0866
+ 
+              Baa    -0.0048    -0.642    -0.229    -0.214 -0.2332  0.9724  0.0001
+    13 C(13)  Bbb    -0.0018    -0.241    -0.086    -0.080  0.3359  0.0804  0.9385
+              Bcc     0.0066     0.883     0.315     0.295  0.9126  0.2189 -0.3454
+ 
+              Baa    -0.0025    -0.333    -0.119    -0.111 -0.1088  0.9934 -0.0358
+    14 C(13)  Bbb    -0.0005    -0.066    -0.023    -0.022  0.1695  0.0540  0.9841
+              Bcc     0.0030     0.399     0.142     0.133  0.9795  0.1010 -0.1742
+ 
+              Baa    -0.0063    -0.847    -0.302    -0.282 -0.1221  0.9920 -0.0328
+    15 C(13)  Bbb     0.0007     0.098     0.035     0.033  0.0144  0.0348  0.9993
+              Bcc     0.0056     0.748     0.267     0.250  0.9924  0.1215 -0.0185
+ 
+              Baa    -0.0038    -0.514    -0.183    -0.171  0.0497  0.7719 -0.6338
+    16 C(13)  Bbb    -0.0029    -0.394    -0.141    -0.132 -0.0771  0.6356  0.7681
+              Bcc     0.0068     0.909     0.324     0.303  0.9958  0.0107  0.0911
+ 
+              Baa    -0.0169    -2.274    -0.811    -0.759 -0.2662  0.9450  0.1903
+    17 C(13)  Bbb     0.0045     0.600     0.214     0.200  0.9631  0.2687  0.0129
+              Bcc     0.0125     1.674     0.597     0.558  0.0390 -0.1867  0.9816
+ 
+              Baa    -0.0133    -1.789    -0.638    -0.597 -0.0999  0.9950  0.0024
+    18 C(13)  Bbb     0.0016     0.209     0.074     0.070 -0.2452 -0.0270  0.9691
+              Bcc     0.0118     1.580     0.564     0.527  0.9643  0.0962  0.2467
+ 
+              Baa    -0.0859    -3.312    -1.182    -1.105 -0.1525 -0.1970  0.9685
+    19 N(14)  Bbb    -0.0808    -3.117    -1.112    -1.040 -0.1963  0.9664  0.1657
+              Bcc     0.1667     6.428     2.294     2.144  0.9686  0.1649  0.1861
+ 
+              Baa    -0.0154    -2.066    -0.737    -0.689 -0.2410  0.9654 -0.1000
+    20 C(13)  Bbb    -0.0041    -0.553    -0.197    -0.185  0.4603  0.2044  0.8639
+              Bcc     0.0195     2.620     0.935     0.874  0.8544  0.1622 -0.4936
+ 
+              Baa    -0.0098    -0.379    -0.135    -0.127 -0.0431  0.9934 -0.1064
+    21 N(14)  Bbb    -0.0057    -0.219    -0.078    -0.073 -0.0413  0.1047  0.9937
+              Bcc     0.0155     0.598     0.213     0.200  0.9982  0.0472  0.0365
+ 
+              Baa    -0.0037    -0.493    -0.176    -0.165 -0.0745  0.9927 -0.0946
+    22 C(13)  Bbb    -0.0020    -0.267    -0.095    -0.089  0.2541  0.1106  0.9608
+              Bcc     0.0057     0.760     0.271     0.253  0.9643  0.0475 -0.2605
+ 
+              Baa    -0.0028    -0.369    -0.132    -0.123 -0.1687  0.9852 -0.0303
+    23 C(13)  Bbb    -0.0007    -0.090    -0.032    -0.030  0.3558  0.0896  0.9303
+              Bcc     0.0034     0.459     0.164     0.153  0.9192  0.1461 -0.3656
+ 
+              Baa    -0.0051    -0.679    -0.242    -0.227 -0.1947  0.9798 -0.0463
+    24 C(13)  Bbb    -0.0009    -0.117    -0.042    -0.039  0.5263  0.1442  0.8380
+              Bcc     0.0059     0.796     0.284     0.266  0.8277  0.1388 -0.5437
+ 
+              Baa    -0.0070    -0.937    -0.334    -0.313 -0.1724  0.9795  0.1042
+    25 C(13)  Bbb    -0.0040    -0.530    -0.189    -0.177  0.4693 -0.0113  0.8830
+              Bcc     0.0109     1.467     0.524     0.489  0.8661  0.2011 -0.4577
+ 
+              Baa    -0.3165   -16.567    -5.911    -5.526  0.9318 -0.3614  0.0346
+    26 Cl(35) Bbb    -0.2400   -12.560    -4.482    -4.189  0.3620  0.9173 -0.1658
+              Bcc     0.5565    29.126    10.393     9.716  0.0282  0.1670  0.9855
+ 
+              Baa    -0.0040    -2.146    -0.766    -0.716 -0.0971  0.9936 -0.0583
+    27 H(1)   Bbb    -0.0032    -1.716    -0.612    -0.572  0.8915  0.1129  0.4387
+              Bcc     0.0072     3.862     1.378     1.288 -0.4425  0.0094  0.8967
+ 
+              Baa    -0.0023    -1.211    -0.432    -0.404 -0.1656  0.9808 -0.1029
+    28 H(1)   Bbb     0.0005     0.269     0.096     0.090  0.9438  0.1274 -0.3049
+              Bcc     0.0018     0.942     0.336     0.314  0.2859  0.1476  0.9468
+ 
+              Baa    -0.0038    -2.038    -0.727    -0.680 -0.1887  0.9804 -0.0567
+    29 H(1)   Bbb    -0.0033    -1.739    -0.621    -0.580 -0.5749 -0.0635  0.8157
+              Bcc     0.0071     3.777     1.348     1.260  0.7961  0.1866  0.5756
+ 
+              Baa    -0.0028    -1.468    -0.524    -0.490 -0.1419  0.9888 -0.0470
+    30 H(1)   Bbb    -0.0013    -0.701    -0.250    -0.234  0.7072  0.1345  0.6941
+              Bcc     0.0041     2.169     0.774     0.723 -0.6927 -0.0652  0.7183
+ 
+              Baa    -0.0013    -0.673    -0.240    -0.224 -0.1813  0.9717 -0.1517
+    31 H(1)   Bbb    -0.0009    -0.469    -0.167    -0.157  0.4755  0.2217  0.8513
+              Bcc     0.0021     1.142     0.407     0.381  0.8608  0.0822 -0.5022
+ 
+              Baa    -0.0008    -0.417    -0.149    -0.139 -0.1074  0.9894 -0.0981
+    32 H(1)   Bbb    -0.0006    -0.335    -0.119    -0.112  0.1526  0.1139  0.9817
+              Bcc     0.0014     0.751     0.268     0.251  0.9824  0.0904 -0.1632
+ 
+              Baa    -0.0013    -0.679    -0.242    -0.226 -0.0621  0.9915 -0.1144
+    33 H(1)   Bbb    -0.0012    -0.631    -0.225    -0.211 -0.0466  0.1116  0.9927
+              Bcc     0.0025     1.310     0.467     0.437  0.9970  0.0670  0.0392
+ 
+              Baa    -0.0057    -3.019    -1.077    -1.007  0.0842  0.9623 -0.2586
+    34 H(1)   Bbb    -0.0033    -1.754    -0.626    -0.585 -0.2107  0.2708  0.9393
+              Bcc     0.0089     4.773     1.703     1.592  0.9739 -0.0246  0.2256
+ 
+              Baa    -0.0024    -1.278    -0.456    -0.426 -0.1366  0.9868 -0.0869
+    35 H(1)   Bbb    -0.0013    -0.698    -0.249    -0.233 -0.2329  0.0532  0.9710
+              Bcc     0.0037     1.976     0.705     0.659  0.9629  0.1529  0.2225
+ 
+              Baa    -0.0012    -0.663    -0.237    -0.221 -0.1567  0.9814 -0.1112
+    36 H(1)   Bbb    -0.0009    -0.490    -0.175    -0.164  0.0322  0.1177  0.9925
+              Bcc     0.0022     1.154     0.412     0.385  0.9871  0.1519 -0.0501
+ 
+              Baa    -0.0009    -0.466    -0.166    -0.155 -0.1757  0.9832 -0.0497
+    37 H(1)   Bbb    -0.0007    -0.374    -0.133    -0.125  0.4005  0.1175  0.9087
+              Bcc     0.0016     0.840     0.300     0.280  0.8993  0.1397 -0.4144
+ 
+              Baa    -0.0016    -0.832    -0.297    -0.277 -0.1326  0.9894  0.0593
+    38 H(1)   Bbb    -0.0015    -0.783    -0.280    -0.261  0.6517  0.0420  0.7573
+              Bcc     0.0030     1.615     0.576     0.539  0.7468  0.1390 -0.6504
+ 
+              Baa    -0.0093    -4.939    -1.763    -1.648 -0.2545  0.9660  0.0462
+    39 H(1)   Bbb    -0.0060    -3.194    -1.140    -1.065  0.6926  0.1487  0.7059
+              Bcc     0.0152     8.133     2.902     2.713 -0.6750 -0.2117  0.7068
+ 
+
+ ---------------------------------------------------------------------------------
+
+   1 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=   15051 NPrTT=   75593 LenC2=   12347 LenP2D=   38375.
+ LDataN:  DoStor=T MaxTD1= 7 Len=  274
+ D1PCM: C-PCM CHGder 1st derivatives, ID1Alg=3 FixD1E=F DoIter=F DoCFld=F I1PDM=0.
+ Calling FoFJK, ICntrl=      2127 FMM=F ISym2X=0 I1Cent= 0 IOpClX= 1 NMat=1 NMatS=1 NMatT=0.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ -------------------------------------------------------------------
+ Center     Atomic                   Forces (Hartrees/Bohr)
+ Number     Number              X              Y              Z
+ -------------------------------------------------------------------
+      1       78           0.017990807    0.002575011    0.041941608
+      2        6           0.003012487   -0.000702196   -0.000665107
+      3        6          -0.001049123   -0.000069823   -0.000721561
+      4        6          -0.001287850   -0.001041794    0.001181814
+      5        6          -0.007698977   -0.001465981   -0.004267982
+      6        6          -0.000407842    0.005455907   -0.014781611
+      7        6           0.004777692   -0.000247356   -0.006330342
+      8        6           0.000497445    0.000275284    0.002549402
+      9        6          -0.001398661    0.000053448    0.001618020
+     10        7           0.000955288   -0.001594361   -0.000138506
+     11        7          -0.002473068    0.000678488   -0.003057630
+     12        6           0.002100713    0.000482728   -0.001011539
+     13        6           0.000040204    0.000260765    0.000654705
+     14        6          -0.001565791   -0.000673597   -0.000093895
+     15        6           0.002630433    0.000430771    0.000056657
+     16        6          -0.000626759    0.000010949    0.002369507
+     17        6          -0.003341603   -0.000791600    0.002075228
+     18        6           0.001456092    0.000059489    0.000783208
+     19        7          -0.011341089   -0.003429276   -0.009358637
+     20        6          -0.000312106    0.000135853   -0.004874537
+     21        7          -0.003511183   -0.001147304   -0.000398625
+     22        6           0.000680936    0.000412269    0.000699088
+     23        6           0.000675346   -0.000538155   -0.000815556
+     24        6          -0.000527514    0.000202108    0.001825268
+     25        6           0.001973914    0.000517305    0.001165527
+     26       17           0.000092849   -0.002043433   -0.007287966
+     27        1          -0.000451824    0.000015263   -0.001464272
+     28        1           0.000246692    0.000216693   -0.000098722
+     29        1          -0.000649129    0.000159066   -0.001829364
+     30        1          -0.001204560   -0.000294099    0.000049967
+     31        1          -0.000144585   -0.000359866    0.000642561
+     32        1           0.000293007    0.000716304    0.000147791
+     33        1          -0.000980499    0.000910292   -0.000944909
+     34        1           0.000920903    0.000010071   -0.000501814
+     35        1           0.000011829   -0.000003351   -0.000268681
+     36        1           0.000396218   -0.000155539    0.000590185
+     37        1          -0.000063434    0.000308285    0.000619177
+     38        1           0.000287821    0.000607757   -0.000713670
+     39        1          -0.000005078    0.000063623    0.000655214
+ -------------------------------------------------------------------
+ Cartesian Forces:  Max     0.041941608 RMS     0.004993956
+
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+ Berny optimization.
+ Search for a local minimum.
+ Step number   1 out of a maximum of    2
+ All quantities printed in internal units (Hartrees-Bohrs-Radians)
+ Second derivative matrix not updated -- first step.
+ ITU=  0
+     Eigenvalues ---    0.00031   0.00042   0.00049   0.00135   0.00217
+     Eigenvalues ---    0.00300   0.00516   0.00684   0.00923   0.00950
+     Eigenvalues ---    0.01052   0.01169   0.01268   0.01610   0.01813
+     Eigenvalues ---    0.02263   0.02552   0.02621   0.02677   0.02838
+     Eigenvalues ---    0.03576   0.04100   0.04626   0.04798   0.05142
+     Eigenvalues ---    0.05653   0.06165   0.06903   0.06972   0.07032
+     Eigenvalues ---    0.07049   0.07086   0.07269   0.07344   0.07846
+     Eigenvalues ---    0.08334   0.08522   0.08830   0.09846   0.10148
+     Eigenvalues ---    0.10612   0.10876   0.11687   0.12256   0.13234
+     Eigenvalues ---    0.13545   0.13912   0.14474   0.15020   0.16115
+     Eigenvalues ---    0.16453   0.17132   0.18791   0.22157   0.23262
+     Eigenvalues ---    0.24630   0.25083   0.25879   0.29109   0.29681
+     Eigenvalues ---    0.30765   0.31291   0.31956   0.33246   0.33501
+     Eigenvalues ---    0.34543   0.36917   0.37562   0.39884   0.42248
+     Eigenvalues ---    0.42789   0.43513   0.47007   0.47655   0.48881
+     Eigenvalues ---    0.49879   0.50348   0.50848   0.55756   0.61351
+     Eigenvalues ---    0.65462   0.71667   0.75581   0.76604   0.83100
+     Eigenvalues ---    0.85251   0.90212   0.97547   1.04666   1.11368
+     Eigenvalues ---    1.14732   1.16736   1.18399   1.19934   1.28923
+     Eigenvalues ---    1.34244   1.39075   1.40799   1.46243   1.47323
+     Eigenvalues ---    1.48591   1.55329   1.55528   1.60767   1.64007
+     Eigenvalues ---    1.65933   1.68827   1.69420   1.71372   1.84013
+     Eigenvalues ---    1.86862
+ Quadratic step=3.226D+00 exceeds max=3.000D-01 adjusted using Lamda=-3.327D-02.
+ Angle between NR and scaled steps=  73.28 degrees.
+ Angle between quadratic step and forces=  44.23 degrees.
+ Linear search not attempted -- first point.
+ B after Tr=     0.004693   -0.001405    0.008188
+         Rot=    1.000000    0.000333    0.000085   -0.000112 Ang=   0.04 deg.
+ Variable       Old X    -DE/DX   Delta X   Delta X   Delta X     New X
+                                 (Linear)    (Quad)   (Total)
+    X1       -0.09931   0.01799   0.00000   0.08003   0.08491  -0.01440
+    Y1        0.27264   0.00258   0.00000  -0.03846  -0.04079   0.23186
+    Z1       -1.58473   0.04194   0.00000   0.21216   0.22019  -1.36453
+    X2       -0.15906   0.00301   0.00000  -0.00317   0.00007  -0.15898
+    Y2        0.73751  -0.00070   0.00000  -0.00853  -0.00497   0.73254
+    Z2        7.54317  -0.00067   0.00000  -0.03803  -0.03036   7.51281
+    X3        2.34789  -0.00105   0.00000  -0.00719  -0.00416   2.34374
+    Y3        1.15306  -0.00007   0.00000  -0.00763  -0.00305   1.15001
+    Z3        8.24152  -0.00072   0.00000  -0.03047  -0.02264   8.21888
+    X4        4.23813  -0.00129   0.00000  -0.00678  -0.00349   4.23464
+    Y4        1.37108  -0.00104   0.00000  -0.00779  -0.00400   1.36709
+    Z4        6.41346   0.00118   0.00000  -0.02830  -0.02029   6.39317
+    X5       -0.76451  -0.00770   0.00000  -0.01463  -0.01088  -0.77539
+    Y5        0.44079  -0.00147   0.00000   0.00654   0.00825   0.44904
+    Z5        4.97428  -0.00427   0.00000  -0.03996  -0.03221   4.94207
+    X6        1.12773  -0.00041   0.00000  -0.00320   0.00083   1.12857
+    Y6        0.50640   0.00546   0.00000   0.02710   0.02804   0.53444
+    Z6        3.17626  -0.01478   0.00000  -0.03808  -0.03006   3.14620
+    X7        3.60554   0.00478   0.00000   0.00131   0.00511   3.61064
+    Y7        1.08495  -0.00025   0.00000   0.00290   0.00485   1.08980
+    Z7        3.85868  -0.00633   0.00000  -0.03256  -0.02448   3.83420
+    X8       -3.33640   0.00050   0.00000  -0.01526  -0.01129  -3.34769
+    Y8        0.18527   0.00028   0.00000   0.00365   0.00415   0.18942
+    Z8        4.00800   0.00255   0.00000  -0.01780  -0.01032   3.99769
+    X9       -5.55235  -0.00140   0.00000  -0.01098  -0.00718  -5.55953
+    Y9       -0.04233   0.00005   0.00000  -0.00642  -0.00553  -0.04786
+    Z9        5.33717   0.00162   0.00000  -0.00689   0.00038   5.33754
+   X10       -7.44831   0.00096   0.00000  -0.00730  -0.00317  -7.45148
+   Y10       -0.17041  -0.00159   0.00000  -0.01096  -0.01168  -0.18209
+   Z10        3.55977  -0.00014   0.00000  -0.00814  -0.00111   3.55866
+   X11       -3.79691  -0.00247   0.00000  -0.01635  -0.01196  -3.80887
+   Y11        0.21711   0.00068   0.00000   0.01411   0.01280   0.22991
+   Z11        1.45416  -0.00306   0.00000  -0.01967  -0.01229   1.44187
+   X12       -6.30825   0.00210   0.00000  -0.01005  -0.00556  -6.31381
+   Y12       -0.01187   0.00048   0.00000   0.00276   0.00072  -0.01115
+   Z12        1.18692  -0.00101   0.00000  -0.00989  -0.00277   1.18415
+   X13       -9.99833   0.00004   0.00000  -0.00747  -0.00333 -10.00166
+   Y13       -0.49508   0.00026   0.00000  -0.00775  -0.00882  -0.50391
+   Z13        3.87363   0.00065   0.00000  -0.00446   0.00235   3.87598
+   X14      -11.50411  -0.00157   0.00000  -0.00911  -0.00458 -11.50869
+   Y14       -0.67957  -0.00067   0.00000   0.00224  -0.00056  -0.68013
+   Z14        1.79553  -0.00009   0.00000  -0.00576   0.00092   1.79645
+   X15      -10.43319   0.00263   0.00000  -0.00611  -0.00119 -10.43438
+   Y15       -0.49805   0.00043   0.00000   0.00993   0.00575  -0.49230
+   Z15       -0.65209   0.00006   0.00000  -0.00640   0.00033  -0.65176
+   X16       -7.88316  -0.00063   0.00000  -0.00772  -0.00283  -7.88599
+   Y16       -0.13480   0.00001   0.00000   0.00562   0.00179  -0.13300
+   Z16       -0.96654   0.00237   0.00000  -0.00503   0.00190  -0.96465
+   X17        5.33214  -0.00334   0.00000  -0.00521  -0.00113   5.33101
+   Y17        1.44038  -0.00079   0.00000  -0.00240  -0.00148   1.43891
+   Z17        1.72698   0.00208   0.00000  -0.01923  -0.01109   1.71589
+   X18        7.90591   0.00146   0.00000  -0.00759  -0.00355   7.90237
+   Y18        1.75302   0.00006   0.00000  -0.00365  -0.00230   1.75072
+   Z18        1.48376   0.00078   0.00000  -0.01811  -0.00974   1.47403
+   X19        4.22499  -0.01134   0.00000  -0.02297  -0.01849   4.20650
+   Y19        1.45055  -0.00343   0.00000  -0.01575  -0.01662   1.43393
+   Z19       -0.60718  -0.00936   0.00000  -0.00855  -0.00060  -0.60778
+   X20        6.05631  -0.00031   0.00000  -0.02710  -0.02238   6.03392
+   Y20        1.67646   0.00014   0.00000  -0.00733  -0.00892   1.66753
+   Z20       -2.30223  -0.00487   0.00000  -0.02176  -0.01365  -2.31588
+   X21        8.37682  -0.00351   0.00000  -0.02384  -0.01938   8.35744
+   Y21        1.90030  -0.00115   0.00000  -0.00689  -0.00716   1.89314
+   Z21       -1.09057  -0.00040   0.00000  -0.01938  -0.01103  -1.10160
+   X22       10.57706   0.00068   0.00000  -0.01448  -0.00984  10.56721
+   Y22        2.12715   0.00041   0.00000  -0.00210  -0.00276   2.12438
+   Z22       -2.44352   0.00070   0.00000  -0.00692   0.00166  -2.44187
+   X23       10.47978   0.00068   0.00000  -0.00544  -0.00036  10.47942
+   Y23        2.09390  -0.00054   0.00000   0.00148  -0.00092   2.09299
+   Z23       -5.02010  -0.00082   0.00000  -0.00663   0.00195  -5.01815
+   X24        8.13934  -0.00053   0.00000  -0.00560  -0.00023   8.13911
+   Y24        1.82118   0.00020   0.00000   0.00810   0.00432   1.82551
+   Z24       -6.30745   0.00183   0.00000  -0.00780   0.00056  -6.30689
+   X25        5.93228   0.00197   0.00000  -0.01008  -0.00490   5.92737
+   Y25        1.63053   0.00052   0.00000   0.00226  -0.00113   1.62940
+   Z25       -4.96349   0.00117   0.00000  -0.01624  -0.00813  -4.97161
+   X26       -2.91979   0.00009   0.00000   0.08966   0.09545  -2.82434
+   Y26       -1.52474  -0.00204   0.00000   0.03444   0.02943  -1.49531
+   Z26       -4.52812  -0.00729   0.00000   0.07301   0.08171  -4.44641
+   X27       -1.61434  -0.00045   0.00000  -0.00598  -0.00297  -1.61731
+   Y27        0.67094   0.00002   0.00000  -0.00976  -0.00557   0.66537
+   Z27        9.00045  -0.00146   0.00000  -0.04074  -0.03327   8.96718
+   X28        2.82072   0.00025   0.00000  -0.00703  -0.00439   2.81633
+   Y28        1.36835   0.00022   0.00000  -0.00538   0.00064   1.36898
+   Z28       10.22981  -0.00010   0.00000  -0.02831  -0.02055  10.20925
+   X29        6.17239  -0.00065   0.00000  -0.00774  -0.00464   6.16774
+   Y29        1.78608   0.00016   0.00000  -0.00499  -0.00038   1.78570
+   Z29        6.99559  -0.00183   0.00000  -0.03322  -0.02516   6.97043
+   X30       -5.93164  -0.00120   0.00000  -0.01611  -0.01264  -5.94427
+   Y30       -0.13234  -0.00029   0.00000  -0.01039  -0.00825  -0.14059
+   Z30        7.34194   0.00005   0.00000  -0.00716   0.00010   7.34204
+   X31      -10.66548  -0.00014   0.00000  -0.00456  -0.00073 -10.66621
+   Y31       -0.59352  -0.00036   0.00000  -0.01058  -0.01052  -0.60404
+   Z31        5.80811   0.00064   0.00000  -0.00184   0.00493   5.81304
+   X32      -13.51811   0.00029   0.00000  -0.00897  -0.00441 -13.52252
+   Y32       -0.98229   0.00072   0.00000   0.01297   0.00988  -0.97241
+   Z32        2.04170   0.00015   0.00000  -0.00406   0.00246   2.04416
+   X33      -11.64011  -0.00098   0.00000  -0.00984  -0.00461 -11.64472
+   Y33       -0.66979   0.00091   0.00000   0.02439   0.01883  -0.65095
+   Z33       -2.29965  -0.00094   0.00000  -0.00875  -0.00212  -2.30178
+   X34       -7.02539   0.00092   0.00000  -0.00030   0.00488  -7.02051
+   Y34        0.00301   0.00001   0.00000   0.00685   0.00199   0.00500
+   Z34       -2.81939  -0.00050   0.00000  -0.00390   0.00308  -2.81631
+   X35        9.41565   0.00001   0.00000  -0.00448  -0.00068   9.41496
+   Y35        1.84461  -0.00000   0.00000  -0.00074   0.00186   1.84647
+   Z35        2.85786  -0.00027   0.00000  -0.02066  -0.01209   2.84577
+   X36       12.30461   0.00040   0.00000  -0.01639  -0.01199  12.29263
+   Y36        2.31015  -0.00016   0.00000  -0.00435  -0.00389   2.30625
+   Z36       -1.35813   0.00059   0.00000   0.00148   0.01024  -1.34789
+   X37       12.22951  -0.00006   0.00000  -0.00218   0.00304  12.23255
+   Y37        2.24904   0.00031   0.00000   0.00654   0.00384   2.25288
+   Z37       -6.07979   0.00062   0.00000   0.00103   0.00981  -6.06998
+   X38        8.10817   0.00029   0.00000   0.00032   0.00604   8.11422
+   Y38        1.74385   0.00061   0.00000   0.01796   0.01281   1.75666
+   Z38       -8.35620  -0.00071   0.00000  -0.00975  -0.00135  -8.35755
+   X39        4.09167  -0.00001   0.00000  -0.00879  -0.00340   4.08827
+   Y39        1.40298   0.00006   0.00000   0.00375  -0.00064   1.40234
+   Z39       -5.85447   0.00066   0.00000  -0.01520  -0.00725  -5.86172
+         Item               Value     Threshold  Converged?
+ Maximum Force            0.041942     0.000450     NO 
+ RMS     Force            0.004994     0.000300     NO 
+ Maximum Displacement     0.220192     0.001800     NO 
+ RMS     Displacement     0.027267     0.001200     NO 
+ Predicted change in Energy=-7.325000D-03
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+
+ 1\1\GINC-SN043\Force\UM06\GenECP\C20H13Cl1N4Pt1(3)\WRODRIGUEZ\13-Apr-2
+ 026\0\\#n uM06/genECP force guess=read nosymm scrf=(solvent=dichlorome
+ thane,cpcm) EmpiricalDispersion=GD3\\MECP_Triplet_State\\0,3\Pt,-0.052
+ 55359,0.14427547,-0.83860139\C,-0.08416841,0.39027369,3.99167212\C,1.2
+ 4245232,0.61017225,4.36122559\C,2.24272199,0.72554629,3.39385655\C,-0.
+ 40456047,0.2332579,2.63227313\C,0.59677078,0.26797619,1.68080604\C,1.9
+ 0796769,0.57412933,2.04192413\C,-1.7655456,0.09804061,2.12094475\C,-2.
+ 93817498,-0.02240083,2.82430617\N,-3.94147475,-0.09017756,1.88375028\N
+ ,-2.00923797,0.11488874,0.76951094\C,-3.338182,-0.00627946,0.62809064\
+ C,-5.2908904,-0.26198727,2.04983787\C,-6.08771501,-0.3596134,0.9501561
+ \C,-5.52100628,-0.26355693,-0.34507152\C,-4.17158928,-0.07133177,-0.51
+ 147319\C,2.82164709,0.76221884,0.91387681\C,4.18362872,0.9276591,0.785
+ 17441\N,2.23576701,0.76759945,-0.32130733\C,3.20485859,0.88714262,-1.2
+ 1828534\N,4.43282356,1.0055937,-0.57710377\C,5.59713684,1.12563864,-1.
+ 29305628\C,5.5456608,1.10804537,-2.65652348\C,4.30715496,0.96372932,-3
+ .33775814\C,3.13922633,0.86283967,-2.62656374\Cl,-1.54508711,-0.806859
+ 89,-2.39617816\H,-0.85427213,0.35504709,4.762833\H,1.4926588,0.7240983
+ 9,5.41338049\H,3.26628686,0.94515233,3.70190809\H,-3.13888648,-0.07003
+ 026,3.88518936\H,-5.64393085,-0.31407938,3.07351948\H,-7.1534753,-0.51
+ 980505,1.08042285\H,-6.15968023,-0.3544351,-1.21692471\H,-3.71767364,0
+ .00159404,-1.49195468\H,4.98254621,0.97612594,1.51231603\H,6.51132183,
+ 1.22247654,-0.71869086\H,6.47157574,1.19013916,-3.21728715\H,4.2906611
+ 5,0.92280335,-4.42191249\H,2.16522019,0.74242738,-3.09805407\\Version=
+ ES64L-G16RevB.01\HF=-1567.5672865\S2=2.016777\S2-1=0.\S2A=2.000147\RMS
+ D=5.365e-09\RMSF=4.994e-03\Dipole=1.7734489,1.1188362,1.7737593\Quadru
+ pole=40.2784567,-32.4577861,-7.8206706,8.1170242,-21.2881062,-4.515978
+ \PG=C01 [X(C20H13Cl1N4Pt1)]\\@
+
+
+ THE MORE POWERFUL THE METHOD, THE MORE CATASTROPHIC THE ERRORS.
+     -- M.D. KAMEN
+ Job cpu time:       0 days  2 hours 31 minutes 43.6 seconds.
+ Elapsed time:       0 days  0 hours 12 minutes 45.6 seconds.
+ File lengths (MBytes):  RWF=    364 Int=      0 D2E=      0 Chk=     96 Scr=      1
+ Normal termination of Gaussian 16 at Mon Apr 13 13:29:28 2026.

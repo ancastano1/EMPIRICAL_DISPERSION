@@ -1,0 +1,26 @@
+%oldchk=IRC_TS_R_v13.chk
+%chk=IRC_R_endpoint_OPT.chk
+%mem=12GB
+%nprocshared=12
+#p uM06/genECP EmpiricalDispersion=GD3 Opt=(MaxCycles=200) scf=(xqc,maxcycle=128) scrf=(solvent=dichloromethane,cpcm) Integral=(Grid=UltraFine) geom=check guess=read nosymm
+
+Opt minimo desde endpoint IRC forward
+
+0 3
+
+H C N Cl 0
+6-31+G(d,p)
+****
+Pt 0
+LANL2DZ
+****
+
+Pt 0
+LANL2DZ
+
+
+
+
+
+
+

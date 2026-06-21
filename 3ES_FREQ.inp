@@ -1,0 +1,26 @@
+%oldchk=3ES.chk
+%chk=3ES_FREQ.chk
+%mem=12GB
+%nproc=12
+#p freq uM06/genECP scrf=(solvent=dichloromethane,cpcm) EmpiricalDispersion=GD3 geom=check guess=read
+
+Frecuencias para confirmar minimo. 3ES.
+
+0 3
+
+H C N Cl 0
+6-31+g(d,p)
+****
+Pt 0
+LANL2DZ
+****
+
+Pt 0
+LANL2DZ
+
+
+
+
+
+
+
